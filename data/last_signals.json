@@ -2,7 +2,7 @@
  "XAUUSD": {
   "key": "XAUUSD",
   "broker_symbol": "XAUUSD",
-  "ts": "2026-11-28T22:16:07.387355+00:00",
+  "ts": "2026-11-29T12:42:20.456048+00:00",
   "signal": "WAIT",
   "state": "MARKET CLOSED",
   "direction_text": "no D1/H4 agreement",
@@ -21,15 +21,15 @@
   "holding": "",
   "invalidation": "",
   "expires_utc": null,
-  "event": "",
+  "event": "German Retail Sales m/m (EUR, Low) Mon 30 Nov 10:00 EAT",
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (1696 min old)",
+   "data stale (2562 min old)",
    "market closed: weekend close",
    "D1 bias -1 and H4 bias +0 do not agree"
   ],
-  "score": 27,
+  "score": 29,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
@@ -39,7 +39,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "3/5"
+   "liquidity": "5/5"
   },
   "risk": null,
   "executable": false,
@@ -48,8 +48,8 @@
    "futures proxy: price differs from Exness CFD by a basis; levels are indicative only"
   ],
   "levels": {
-   "prev_day_high": 3683.5,
-   "prev_day_low": 3549.9,
+   "prev_day_high": 3712.8,
+   "prev_day_low": 3578.8,
    "session_high": null,
    "session_low": null,
    "support": [
@@ -112,22 +112,22 @@
   },
   "indicators": {
    "D1": {
-    "close": 3639.6,
-    "ema20": 3807.37,
-    "ema50": 3997.58,
-    "ema200": 4216.76,
-    "rsi14": 37.0,
-    "macd_hist": -25.821,
-    "atr14": 114.74,
-    "bb_upper": 4236.12,
-    "bb_lower": 3467.46,
+    "close": 3668.5,
+    "ema20": 3810.12,
+    "ema50": 3998.71,
+    "ema200": 4217.05,
+    "rsi14": 38.9,
+    "macd_hist": -23.976,
+    "atr14": 116.83,
+    "bb_upper": 4234.57,
+    "bb_lower": 3471.9,
     "bias": -1
    },
    "H4": {
     "close": 3674.6,
     "ema20": 3603.6,
     "ema50": 3673.71,
-    "ema200": 3918.33,
+    "ema200": 3918.32,
     "rsi14": 59.0,
     "macd_hist": 19.612,
     "atr14": 49.89,
@@ -177,7 +177,7 @@
  "XAGUSD": {
   "key": "XAGUSD",
   "broker_symbol": "XAGUSD",
-  "ts": "2026-11-28T22:16:07.387355+00:00",
+  "ts": "2026-11-29T12:42:20.456048+00:00",
   "signal": "WAIT",
   "state": "MARKET CLOSED",
   "direction_text": "no D1/H4 agreement",
@@ -196,17 +196,17 @@
   "holding": "",
   "invalidation": "",
   "expires_utc": null,
-  "event": "",
+  "event": "German Retail Sales m/m (EUR, Low) Mon 30 Nov 10:00 EAT",
   "supporting": [],
   "contrary": [
    "H1 ATR at 96.7th percentile"
   ],
   "reasons_wait": [
-   "data stale (1696 min old)",
+   "data stale (2562 min old)",
    "market closed: weekend close",
    "D1 bias -1 and H4 bias +0 do not agree"
   ],
-  "score": 20,
+  "score": 22,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
@@ -216,7 +216,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "3/5"
+   "liquidity": "5/5"
   },
   "risk": null,
   "executable": false,
@@ -225,8 +225,8 @@
    "futures proxy: price differs from Exness CFD by a basis; levels are indicative only"
   ],
   "levels": {
-   "prev_day_high": 44.3,
-   "prev_day_low": 40.59,
+   "prev_day_high": 44.835,
+   "prev_day_low": 41.075,
    "session_high": null,
    "session_low": null,
    "support": [
@@ -279,15 +279,15 @@
   },
   "indicators": {
    "D1": {
-    "close": 43.167,
-    "ema20": 47.032,
-    "ema50": 52.74,
-    "ema200": 60.747,
-    "rsi14": 36.2,
-    "macd_hist": -0.4148,
-    "atr14": 1.849,
-    "bb_upper": 55.866,
-    "bb_lower": 39.3,
+    "close": 43.702,
+    "ema20": 47.083,
+    "ema50": 52.761,
+    "ema200": 60.753,
+    "rsi14": 37.7,
+    "macd_hist": -0.3807,
+    "atr14": 1.887,
+    "bb_upper": 55.838,
+    "bb_lower": 39.381,
     "bias": -1
    },
    "H4": {
@@ -344,7 +344,7 @@
  "USOIL": {
   "key": "USOIL",
   "broker_symbol": "USOIL",
-  "ts": "2026-11-28T22:16:07.387355+00:00",
+  "ts": "2026-11-29T12:42:20.456048+00:00",
   "signal": "WAIT",
   "state": "MARKET CLOSED",
   "direction_text": "no D1/H4 agreement",
@@ -367,11 +367,11 @@
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (1696 min old)",
+   "data stale (2562 min old)",
    "market closed: weekend close",
    "D1 bias +0 and H4 bias -1 do not agree"
   ],
-  "score": 22,
+  "score": 24,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
@@ -381,7 +381,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "3/5"
+   "liquidity": "5/5"
   },
   "risk": null,
   "executable": false,
@@ -514,7 +514,7 @@
  "UKOIL": {
   "key": "UKOIL",
   "broker_symbol": "UKOIL",
-  "ts": "2026-11-28T22:16:07.387355+00:00",
+  "ts": "2026-11-29T12:42:20.456048+00:00",
   "signal": "WAIT",
   "state": "MARKET CLOSED",
   "direction_text": "no D1/H4 agreement",
@@ -537,11 +537,11 @@
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (1696 min old)",
+   "data stale (2562 min old)",
    "market closed: weekend close",
    "D1 bias +0 and H4 bias -1 do not agree"
   ],
-  "score": 22,
+  "score": 24,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
@@ -551,7 +551,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "3/5"
+   "liquidity": "5/5"
   },
   "risk": null,
   "executable": false,
@@ -560,8 +560,8 @@
    "futures proxy: price differs from Exness CFD by a basis; levels are indicative only"
   ],
   "levels": {
-   "prev_day_high": 98.0,
-   "prev_day_low": 93.54,
+   "prev_day_high": 93.14,
+   "prev_day_low": 89.77,
    "session_high": null,
    "session_low": null,
    "support": [
@@ -614,15 +614,15 @@
   },
   "indicators": {
    "D1": {
-    "close": 95.44,
-    "ema20": 96.214,
-    "ema50": 98.929,
-    "ema200": 92.526,
-    "rsi14": 46.2,
-    "macd_hist": 0.1489,
-    "atr14": 4.402,
-    "bb_upper": 108.506,
-    "bb_lower": 83.356,
+    "close": 90.84,
+    "ema20": 95.775,
+    "ema50": 98.749,
+    "ema200": 92.481,
+    "rsi14": 39.5,
+    "macd_hist": -0.1446,
+    "atr14": 4.429,
+    "bb_upper": 108.47,
+    "bb_lower": 82.932,
     "bias": 0
    },
    "H4": {
