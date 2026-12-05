@@ -2,7 +2,7 @@
  "XAUUSD": {
   "key": "XAUUSD",
   "broker_symbol": "XAUUSD",
-  "ts": "2026-12-05T12:41:41.735504+00:00",
+  "ts": "2026-12-05T22:30:16.449777+00:00",
   "signal": "WAIT",
   "state": "MARKET CLOSED",
   "direction_text": "no D1/H4 agreement",
@@ -25,11 +25,11 @@
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (882 min old)",
+   "data stale (1470 min old)",
    "market closed: weekend close",
    "D1 bias -1 and H4 bias +0 do not agree"
   ],
-  "score": 24,
+  "score": 22,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
@@ -39,7 +39,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "5/5"
+   "liquidity": "3/5"
   },
   "risk": null,
   "executable": false,
@@ -167,7 +167,7 @@
  "XAGUSD": {
   "key": "XAGUSD",
   "broker_symbol": "XAGUSD",
-  "ts": "2026-12-05T12:41:41.735504+00:00",
+  "ts": "2026-12-05T22:30:16.449777+00:00",
   "signal": "WAIT",
   "state": "MARKET CLOSED",
   "direction_text": "no D1/H4 agreement",
@@ -190,11 +190,11 @@
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (882 min old)",
+   "data stale (1470 min old)",
    "market closed: weekend close",
    "D1 bias -1 and H4 bias +0 do not agree"
   ],
-  "score": 24,
+  "score": 22,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
@@ -204,7 +204,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "5/5"
+   "liquidity": "3/5"
   },
   "risk": null,
   "executable": false,
@@ -327,7 +327,7 @@
  "USOIL": {
   "key": "USOIL",
   "broker_symbol": "USOIL",
-  "ts": "2026-12-05T12:41:41.735504+00:00",
+  "ts": "2026-12-05T22:30:16.449777+00:00",
   "signal": "WAIT",
   "state": "MARKET CLOSED",
   "direction_text": "no D1/H4 agreement",
@@ -350,11 +350,11 @@
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (882 min old)",
+   "data stale (1470 min old)",
    "market closed: weekend close",
    "D1 bias +0 and H4 bias -1 do not agree"
   ],
-  "score": 29,
+  "score": 27,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
@@ -364,7 +364,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "5/5"
+   "liquidity": "3/5"
   },
   "risk": null,
   "executable": false,
@@ -481,7 +481,7 @@
  "UKOIL": {
   "key": "UKOIL",
   "broker_symbol": "UKOIL",
-  "ts": "2026-12-05T12:41:41.735504+00:00",
+  "ts": "2026-12-05T22:30:16.449777+00:00",
   "signal": "WAIT",
   "state": "MARKET CLOSED",
   "direction_text": "no D1/H4 agreement",
@@ -506,11 +506,11 @@
    "H1 ATR at 90.8th percentile"
   ],
   "reasons_wait": [
-   "data stale (882 min old)",
+   "data stale (1470 min old)",
    "market closed: weekend close",
    "D1 bias +0 and H4 bias +0 do not agree"
   ],
-  "score": 22,
+  "score": 20,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
@@ -520,7 +520,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "5/5"
+   "liquidity": "3/5"
   },
   "risk": null,
   "executable": false,

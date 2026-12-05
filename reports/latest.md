@@ -1,6 +1,6 @@
 # EXNESS AI — EVENING MARKET INTELLIGENCE
 
-**Saturday 05 December 2026, 15:41 EAT**
+**Sunday 06 December 2026, 01:30 EAT**
 
 > Research output, not financial advice. No trades are placed by this system. Stops are not guaranteed; gaps and slippage can exceed planned losses.
 
@@ -13,9 +13,7 @@
 Cross-asset: DXY 104.9 (-0.14, 20d trend up, close of 2026-12-04); US10Y 5.022 (-0.054, 20d trend up, close of 2026-12-04); gold/silver ratio 82.0.
 
 Recent headlines (titles only, unverified beyond the publisher):
-- [U.S. Oil, Gas Rig Count Still Stuck in the Mud](https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html) — OilPrice.com, 04 Dec 21:32 EAT
-- [Britain’s Biggest Undeveloped Oilfield Faces Fresh Delays](https://oilprice.com/Energy/Energy-General/Britains-Biggest-Undeveloped-Oilfield-Faces-Fresh-Delays.html) — OilPrice.com, 04 Dec 20:00 EAT
-- [Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks](https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html) — OilPrice.com, 04 Dec 19:44 EAT
+- [Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal](https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html) — OilPrice.com, 06 Dec 01:00 EAT
 
 ## B. Updated signals
 | Instrument | Price | Signal | Entry trigger | Stop | TP1 | TP2 | R:R |
@@ -25,10 +23,10 @@ Recent headlines (titles only, unverified beyond the publisher):
 | USOIL | 83.15 | WAIT (MARKET CLOSED) | — | — | — | — | — |
 | UKOIL | 91.63 | WAIT (MARKET CLOSED) | — | — | — | — | — |
 
-- XAUUSD: WAIT — data stale (882 min old); market closed: weekend close; D1 bias -1 and H4 bias +0 do not agree
-- XAGUSD: WAIT — data stale (882 min old); market closed: weekend close; D1 bias -1 and H4 bias +0 do not agree
-- USOIL: WAIT — data stale (882 min old); market closed: weekend close; D1 bias +0 and H4 bias -1 do not agree
-- UKOIL: WAIT — data stale (882 min old); market closed: weekend close; D1 bias +0 and H4 bias +0 do not agree
+- XAUUSD: WAIT — data stale (1470 min old); market closed: weekend close; D1 bias -1 and H4 bias +0 do not agree
+- XAGUSD: WAIT — data stale (1470 min old); market closed: weekend close; D1 bias -1 and H4 bias +0 do not agree
+- USOIL: WAIT — data stale (1470 min old); market closed: weekend close; D1 bias +0 and H4 bias -1 do not agree
+- UKOIL: WAIT — data stale (1470 min old); market closed: weekend close; D1 bias +0 and H4 bias +0 do not agree
 
 ## C. Morning signal review
 No BUY/SELL setups were issued this morning.
