@@ -1,32 +1,31 @@
 # EXNESS AI — EVENING MARKET INTELLIGENCE
 
-**Sunday 06 December 2026, 15:41 EAT**
+**Monday 07 December 2026, 01:30 EAT**
 
 > Research output, not financial advice. No trades are placed by this system. Stops are not guaranteed; gaps and slippage can exceed planned losses.
 
 ## A. What changed today
-- XAUUSD: 3,707.9 → 3,783.3 (+75.400); signal WAIT/NO SETUP → WAIT/MARKET CLOSED
-- XAGUSD: 44.595 → 46.123 (+1.528); signal WAIT/NO SETUP → WAIT/MARKET CLOSED
-- USOIL: 83.53 → 83.15 (-0.380); signal WAIT/NO SETUP → WAIT/MARKET CLOSED
-- UKOIL: 89.34 → 91.63 (+2.290); signal WAIT/NO SETUP → WAIT/MARKET CLOSED
+- XAUUSD: 3,707.9 → 3,783.3 (+75.400); signal WAIT/NO SETUP → WAIT/NO SETUP
+- XAGUSD: 44.595 → 46.123 (+1.528); signal WAIT/NO SETUP → WAIT/NO SETUP
+- USOIL: 83.53 → 83.15 (-0.380); signal WAIT/NO SETUP → WAIT/NO SETUP
+- UKOIL: 89.34 → 91.63 (+2.290); signal WAIT/NO SETUP → WAIT/NO SETUP
 
-Cross-asset: DXY 104.9 (-0.14, 20d trend up, close of 2026-12-04); US10Y 5.022 (-0.054, 20d trend up, close of 2026-12-04); gold/silver ratio 82.0.
+Cross-asset: DXY 104.945 (+0.045, 20d trend up, close of 2026-12-06); US10Y 5.022 (-0.054, 20d trend up, close of 2026-12-04); gold/silver ratio 82.0.
 
-Recent headlines (titles only, unverified beyond the publisher):
-- [Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal](https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html) — OilPrice.com, 06 Dec 01:00 EAT
+Headlines: none retrieved.
 
 ## B. Updated signals
 | Instrument | Price | Signal | Entry trigger | Stop | TP1 | TP2 | R:R |
 |---|---|---|---|---|---|---|---|
-| XAUUSD | 3,783.3 | WAIT (MARKET CLOSED) | — | — | — | — | — |
-| XAGUSD | 46.123 | WAIT (MARKET CLOSED) | — | — | — | — | — |
-| USOIL | 83.15 | WAIT (MARKET CLOSED) | — | — | — | — | — |
-| UKOIL | 91.63 | WAIT (MARKET CLOSED) | — | — | — | — | — |
+| XAUUSD | 3,783.3 | WAIT (NO SETUP) | — | — | — | — | — |
+| XAGUSD | 46.123 | WAIT (NO SETUP) | — | — | — | — | — |
+| USOIL | 83.15 | WAIT (NO SETUP) | — | — | — | — | — |
+| UKOIL | 91.63 | WAIT (NO SETUP) | — | — | — | — | — |
 
-- XAUUSD: WAIT — data stale (2321 min old); market closed: weekend close; D1 bias -1 and H4 bias +0 do not agree
-- XAGUSD: WAIT — data stale (2321 min old); market closed: weekend close; D1 bias -1 and H4 bias +0 do not agree
-- USOIL: WAIT — data stale (2321 min old); market closed: weekend close; D1 bias +0 and H4 bias -1 do not agree
-- UKOIL: WAIT — data stale (2321 min old); market closed: weekend close; D1 bias +0 and H4 bias +0 do not agree
+- XAUUSD: WAIT — data stale (2910 min old); D1 bias -1 and H4 bias +0 do not agree
+- XAGUSD: WAIT — data stale (2910 min old); D1 bias -1 and H4 bias +0 do not agree
+- USOIL: WAIT — data stale (2910 min old); D1 bias +0 and H4 bias -1 do not agree
+- UKOIL: WAIT — data stale (2910 min old); D1 bias +0 and H4 bias +0 do not agree
 
 ## C. Morning signal review
 No BUY/SELL setups were issued this morning.
