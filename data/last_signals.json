@@ -2,12 +2,12 @@
  "XAUUSD": {
   "key": "XAUUSD",
   "broker_symbol": "XAUUSD",
-  "ts": "2026-12-06T22:30:12.797734+00:00",
+  "ts": "2026-12-07T14:18:08.239882+00:00",
   "signal": "WAIT",
   "state": "NO SETUP",
   "direction_text": "no D1/H4 agreement",
   "regime": "reversing (H4 CHoCH)",
-  "price": 3783.3,
+  "price": 3778.4,
   "bid": null,
   "ask": null,
   "spread": null,
@@ -21,12 +21,12 @@
   "holding": "",
   "invalidation": "",
   "expires_utc": null,
-  "event": "Revised GDP q/q (EUR, Low) Mon 07 Dec 13:00 EAT",
+  "event": "CPI y/y (CNY, Low) Wed 09 Dec 04:30 EAT",
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (2910 min old)",
-   "D1 bias -1 and H4 bias +0 do not agree"
+   "D1 bias -1 and H4 bias +0 do not agree",
+   "high-impact event within 90 min: ECB President-Designate Hernandez de Cos Speaks Mon 07 Dec 16:30 EAT"
   ],
   "score": 19,
   "score_breakdown": {
@@ -37,8 +37,8 @@
    "fundamental": "0/10",
    "costs": "4/10",
    "reward_risk": "0/10",
-   "event_risk": "2/5",
-   "liquidity": "3/5"
+   "event_risk": "0/5",
+   "liquidity": "5/5"
   },
   "risk": null,
   "executable": false,
@@ -49,8 +49,8 @@
   "levels": {
    "prev_day_high": 3821.8,
    "prev_day_low": 3653.6,
-   "session_high": null,
-   "session_low": null,
+   "session_high": 3847.8,
+   "session_low": 3774.5,
    "support": [
     3759.5,
     3731.3,
@@ -58,10 +58,10 @@
    ],
    "resistance": [
     3803.6,
-    3843.7,
+    3844.52,
     3890.9
    ],
-   "h4_swing_high": 3803.6,
+   "h4_swing_high": 3847.8,
    "h4_swing_low": 3653.9,
    "fvg_h1": [
     {
@@ -76,11 +76,6 @@
     }
    ],
    "zones_h1": [
-    {
-     "type": "supply",
-     "top": 3679.3,
-     "bottom": 3652.4
-    },
     {
      "type": "demand",
      "top": 3683.3,
@@ -97,14 +92,14 @@
      "bottom": 3666.8
     }
    ],
-   "latest_m15_bar_utc": "2026-12-04T21:45:00+00:00"
+   "latest_m15_bar_utc": "2026-12-07T14:00:00+00:00"
   },
   "indicators": {
    "D1": {
     "close": 3783.3,
     "ema20": 3770.26,
     "ema50": 3945.17,
-    "ema200": 4191.88,
+    "ema200": 4192.05,
     "rsi14": 47.7,
     "macd_hist": 20.396,
     "atr14": 117.75,
@@ -113,40 +108,40 @@
     "bias": -1
    },
    "H4": {
-    "close": 3783.3,
-    "ema20": 3715.15,
-    "ema50": 3694.65,
-    "ema200": 3858.68,
-    "rsi14": 60.0,
-    "macd_hist": 6.284,
-    "atr14": 48.97,
-    "bb_upper": 3819.98,
-    "bb_lower": 3585.34,
+    "close": 3785.5,
+    "ema20": 3742.94,
+    "ema50": 3710.3,
+    "ema200": 3856.43,
+    "rsi14": 57.6,
+    "macd_hist": 4.799,
+    "atr14": 48.18,
+    "bb_upper": 3848.66,
+    "bb_lower": 3626.11,
     "bias": 0
    },
    "H1": {
-    "close": 3783.3,
-    "ema20": 3749.99,
-    "ema50": 3724.98,
-    "ema200": 3696.45,
-    "rsi14": 60.8,
-    "macd_hist": 10.737,
-    "atr14": 24.31,
-    "bb_upper": 3833.57,
-    "bb_lower": 3615.07,
+    "close": 3781.8,
+    "ema20": 3784.39,
+    "ema50": 3757.02,
+    "ema200": 3710.45,
+    "rsi14": 51.3,
+    "macd_hist": -4.479,
+    "atr14": 22.05,
+    "bb_upper": 3825.44,
+    "bb_lower": 3768.71,
     "bias": 1
    },
    "M15": {
-    "close": 3783.3,
-    "ema20": 3793.76,
-    "ema50": 3763.44,
-    "ema200": 3724.36,
-    "rsi14": 48.9,
-    "macd_hist": -4.242,
-    "atr14": 11.89,
-    "bb_upper": 3822.24,
-    "bb_lower": 3775.7,
-    "bias": 1
+    "close": 3778.4,
+    "ema20": 3789.75,
+    "ema50": 3791.98,
+    "ema200": 3758.07,
+    "rsi14": 36.9,
+    "macd_hist": -1.325,
+    "atr14": 9.37,
+    "bb_upper": 3813.28,
+    "bb_lower": 3771.64,
+    "bias": 0
    },
    "structure": {
     "D1": "bullish",
@@ -158,7 +153,7 @@
     "M15_candle": null,
     "volatility": {
      "regime": "normal",
-     "percentile": 74.2
+     "percentile": 50.8
     }
    }
   }
@@ -166,12 +161,12 @@
  "XAGUSD": {
   "key": "XAGUSD",
   "broker_symbol": "XAGUSD",
-  "ts": "2026-12-06T22:30:12.797734+00:00",
+  "ts": "2026-12-07T14:18:08.239882+00:00",
   "signal": "WAIT",
   "state": "NO SETUP",
   "direction_text": "no D1/H4 agreement",
   "regime": "range-bound / mixed",
-  "price": 46.123,
+  "price": 45.165,
   "bid": null,
   "ask": null,
   "spread": null,
@@ -185,12 +180,12 @@
   "holding": "",
   "invalidation": "",
   "expires_utc": null,
-  "event": "Revised GDP q/q (EUR, Low) Mon 07 Dec 13:00 EAT",
+  "event": "CPI y/y (CNY, Low) Wed 09 Dec 04:30 EAT",
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (2910 min old)",
-   "D1 bias -1 and H4 bias +0 do not agree"
+   "D1 bias -1 and H4 bias +0 do not agree",
+   "high-impact event within 90 min: ECB President-Designate Hernandez de Cos Speaks Mon 07 Dec 16:30 EAT"
   ],
   "score": 19,
   "score_breakdown": {
@@ -201,8 +196,8 @@
    "fundamental": "0/10",
    "costs": "4/10",
    "reward_risk": "0/10",
-   "event_risk": "2/5",
-   "liquidity": "3/5"
+   "event_risk": "0/5",
+   "liquidity": "5/5"
   },
   "risk": null,
   "executable": false,
@@ -211,42 +206,42 @@
    "futures proxy: price differs from Exness CFD by a basis; levels are indicative only"
   ],
   "levels": {
-   "prev_day_high": 46.605,
-   "prev_day_low": 43.2,
-   "session_high": null,
-   "session_low": null,
+   "prev_day_high": 45.683,
+   "prev_day_low": 42.81,
+   "session_high": 47.415,
+   "session_low": 45.085,
    "support": [
-    45.785,
     45.028,
-    44.113
+    44.113,
+    42.904
    ],
    "resistance": [
+    45.785,
     46.46,
-    47.005,
-    47.92
+    47.21
    ],
-   "h4_swing_high": 47.005,
+   "h4_swing_high": 47.415,
    "h4_swing_low": 43.2,
    "fvg_h1": [
     {
-     "dir": "bullish",
-     "top": 43.525,
-     "bottom": 43.52
+     "dir": "bearish",
+     "top": 46.645,
+     "bottom": 46.47
     },
     {
-     "dir": "bullish",
-     "top": 43.735,
-     "bottom": 43.59
+     "dir": "bearish",
+     "top": 45.96,
+     "bottom": 45.85
     },
     {
-     "dir": "bullish",
-     "top": 45.15,
-     "bottom": 44.02
+     "dir": "bearish",
+     "top": 45.805,
+     "bottom": 45.65
     },
     {
-     "dir": "bullish",
-     "top": 46.21,
-     "bottom": 45.71
+     "dir": "bearish",
+     "top": 45.545,
+     "bottom": 45.465
     }
    ],
    "zones_h1": [
@@ -256,68 +251,68 @@
      "bottom": 44.325
     }
    ],
-   "latest_m15_bar_utc": "2026-12-04T21:45:00+00:00"
+   "latest_m15_bar_utc": "2026-12-07T14:00:00+00:00"
   },
   "indicators": {
    "D1": {
-    "close": 46.123,
-    "ema20": 46.071,
-    "ema50": 51.242,
-    "ema200": 59.954,
-    "rsi14": 46.2,
-    "macd_hist": 0.6201,
-    "atr14": 2.019,
-    "bb_upper": 53.676,
-    "bb_lower": 38.314,
+    "close": 45.683,
+    "ema20": 46.029,
+    "ema50": 51.225,
+    "ema200": 59.957,
+    "rsi14": 45.0,
+    "macd_hist": 0.592,
+    "atr14": 1.998,
+    "bb_upper": 53.655,
+    "bb_lower": 38.292,
     "bias": -1
    },
    "H4": {
-    "close": 46.123,
-    "ema20": 44.947,
-    "ema50": 44.454,
-    "ema200": 48.779,
-    "rsi14": 58.5,
-    "macd_hist": 0.007,
-    "atr14": 1.045,
-    "bb_upper": 47.332,
-    "bb_lower": 42.459,
+    "close": 45.56,
+    "ema20": 45.317,
+    "ema50": 44.698,
+    "ema200": 48.675,
+    "rsi14": 53.1,
+    "macd_hist": -0.0212,
+    "atr14": 1.037,
+    "bb_upper": 47.471,
+    "bb_lower": 43.442,
     "bias": 0
    },
    "H1": {
-    "close": 46.123,
-    "ema20": 45.443,
-    "ema50": 45.142,
-    "ema200": 44.504,
-    "rsi14": 60.5,
-    "macd_hist": 0.2436,
-    "atr14": 0.506,
-    "bb_upper": 47.185,
-    "bb_lower": 42.441,
-    "bias": 1
+    "close": 45.215,
+    "ema20": 45.742,
+    "ema50": 45.496,
+    "ema200": 44.709,
+    "rsi14": 42.0,
+    "macd_hist": -0.14,
+    "atr14": 0.468,
+    "bb_upper": 46.926,
+    "bb_lower": 45.209,
+    "bias": 0
    },
    "M15": {
-    "close": 46.123,
-    "ema20": 46.173,
-    "ema50": 45.639,
-    "ema200": 45.136,
-    "rsi14": 53.4,
-    "macd_hist": -0.0909,
-    "atr14": 0.22,
-    "bb_upper": 46.551,
-    "bb_lower": 46.103,
-    "bias": 1
+    "close": 45.165,
+    "ema20": 45.546,
+    "ema50": 45.783,
+    "ema200": 45.524,
+    "rsi14": 29.6,
+    "macd_hist": -0.0345,
+    "atr14": 0.204,
+    "bb_upper": 46.346,
+    "bb_lower": 44.917,
+    "bias": 0
    },
    "structure": {
     "D1": "bullish",
     "H4": "bullish",
-    "H1": "bullish",
-    "H4_last_event": "BOS bullish @ 45.175",
-    "H1_divergence": null,
-    "H1_sweeps": 3,
-    "M15_candle": "bearish_engulfing",
+    "H1": "bearish",
+    "H4_last_event": "BOS bullish @ 47.005",
+    "H1_divergence": "bearish",
+    "H1_sweeps": 1,
+    "M15_candle": null,
     "volatility": {
      "regime": "normal",
-     "percentile": 56.7
+     "percentile": 40.0
     }
    }
   }
@@ -325,12 +320,12 @@
  "USOIL": {
   "key": "USOIL",
   "broker_symbol": "USOIL",
-  "ts": "2026-12-06T22:30:12.797734+00:00",
+  "ts": "2026-12-07T14:18:08.239882+00:00",
   "signal": "WAIT",
   "state": "NO SETUP",
   "direction_text": "no D1/H4 agreement",
   "regime": "range-bound / mixed",
-  "price": 83.15,
+  "price": 83.34,
   "bid": null,
   "ask": null,
   "spread": null,
@@ -344,12 +339,12 @@
   "holding": "",
   "invalidation": "",
   "expires_utc": null,
-  "event": "Revised GDP q/q (EUR, Low) Mon 07 Dec 13:00 EAT",
+  "event": "",
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (2910 min old)",
-   "D1 bias +0 and H4 bias -1 do not agree"
+   "D1 bias +0 and H4 bias -1 do not agree",
+   "high-impact event within 90 min: ECB President-Designate Hernandez de Cos Speaks Mon 07 Dec 16:30 EAT"
   ],
   "score": 24,
   "score_breakdown": {
@@ -360,8 +355,8 @@
    "fundamental": "5/10",
    "costs": "4/10",
    "reward_risk": "0/10",
-   "event_risk": "2/5",
-   "liquidity": "3/5"
+   "event_risk": "0/5",
+   "liquidity": "5/5"
   },
   "risk": null,
   "executable": false,
@@ -372,8 +367,8 @@
   "levels": {
    "prev_day_high": 84.58,
    "prev_day_low": 81.65,
-   "session_high": null,
-   "session_low": null,
+   "session_high": 84.86,
+   "session_low": 82.91,
    "support": [
     82.84,
     81.93,
@@ -389,34 +384,34 @@
    "fvg_h1": [
     {
      "dir": "bearish",
+     "top": 86.31,
+     "bottom": 85.96
+    },
+    {
+     "dir": "bearish",
      "top": 85.01,
      "bottom": 84.63
-    },
-    {
-     "dir": "bearish",
-     "top": 83.82,
-     "bottom": 83.63
-    },
-    {
-     "dir": "bearish",
-     "top": 83.43,
-     "bottom": 83.24
     },
     {
      "dir": "bullish",
      "top": 82.61,
      "bottom": 82.57
+    },
+    {
+     "dir": "bearish",
+     "top": 84.27,
+     "bottom": 84.07
     }
    ],
    "zones_h1": [],
-   "latest_m15_bar_utc": "2026-12-04T21:45:00+00:00"
+   "latest_m15_bar_utc": "2026-12-07T14:00:00+00:00"
   },
   "indicators": {
    "D1": {
     "close": 83.15,
     "ema20": 86.136,
     "ema50": 89.133,
-    "ema200": 85.713,
+    "ema200": 85.721,
     "rsi14": 41.6,
     "macd_hist": 0.3627,
     "atr14": 3.733,
@@ -425,40 +420,40 @@
     "bias": 0
    },
    "H4": {
-    "close": 83.15,
-    "ema20": 84.289,
-    "ema50": 84.344,
-    "ema200": 87.925,
-    "rsi14": 41.2,
-    "macd_hist": -0.4623,
-    "atr14": 1.106,
-    "bb_upper": 88.915,
-    "bb_lower": 81.747,
+    "close": 83.17,
+    "ema20": 84.106,
+    "ema50": 84.253,
+    "ema200": 87.76,
+    "rsi14": 43.2,
+    "macd_hist": -0.1516,
+    "atr14": 1.088,
+    "bb_upper": 88.26,
+    "bb_lower": 81.238,
     "bias": -1
    },
    "H1": {
-    "close": 83.15,
-    "ema20": 83.253,
-    "ema50": 84.163,
-    "ema200": 84.45,
-    "rsi14": 44.6,
-    "macd_hist": 0.1647,
-    "atr14": 0.555,
-    "bb_upper": 84.118,
-    "bb_lower": 81.981,
+    "close": 83.44,
+    "ema20": 83.682,
+    "ema50": 84.027,
+    "ema200": 84.37,
+    "rsi14": 46.3,
+    "macd_hist": -0.054,
+    "atr14": 0.558,
+    "bb_upper": 84.93,
+    "bb_lower": 82.439,
     "bias": -1
    },
    "M15": {
-    "close": 83.15,
-    "ema20": 83.013,
-    "ema50": 82.989,
-    "ema200": 84.157,
-    "rsi14": 55.4,
-    "macd_hist": -0.0135,
-    "atr14": 0.249,
-    "bb_upper": 83.423,
-    "bb_lower": 82.691,
-    "bias": 0
+    "close": 83.34,
+    "ema20": 83.506,
+    "ema50": 83.679,
+    "ema200": 84.015,
+    "rsi14": 42.9,
+    "macd_hist": 0.0191,
+    "atr14": 0.294,
+    "bb_upper": 84.034,
+    "bb_lower": 82.889,
+    "bias": -1
    },
    "structure": {
     "D1": "bearish",
@@ -466,11 +461,11 @@
     "H1": "bearish",
     "H4_last_event": "CHoCH bearish @ 86.25",
     "H1_divergence": null,
-    "H1_sweeps": 0,
+    "H1_sweeps": 2,
     "M15_candle": null,
     "volatility": {
      "regime": "normal",
-     "percentile": 38.3
+     "percentile": 49.2
     }
    }
   }
@@ -478,12 +473,12 @@
  "UKOIL": {
   "key": "UKOIL",
   "broker_symbol": "UKOIL",
-  "ts": "2026-12-06T22:30:12.797734+00:00",
+  "ts": "2026-12-07T14:18:08.239882+00:00",
   "signal": "WAIT",
   "state": "NO SETUP",
   "direction_text": "no D1/H4 agreement",
-  "regime": "highly volatile",
-  "price": 91.63,
+  "regime": "reversing (H4 CHoCH)",
+  "price": 92.23,
   "bid": null,
   "ask": null,
   "spread": null,
@@ -497,26 +492,24 @@
   "holding": "",
   "invalidation": "",
   "expires_utc": null,
-  "event": "Revised GDP q/q (EUR, Low) Mon 07 Dec 13:00 EAT",
+  "event": "",
   "supporting": [],
-  "contrary": [
-   "H1 ATR at 90.8th percentile"
-  ],
+  "contrary": [],
   "reasons_wait": [
-   "data stale (2910 min old)",
-   "D1 bias +0 and H4 bias +0 do not agree"
+   "D1 bias +0 and H4 bias +0 do not agree",
+   "high-impact event within 90 min: ECB President-Designate Hernandez de Cos Speaks Mon 07 Dec 16:30 EAT"
   ],
-  "score": 17,
+  "score": 24,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
    "structure": "0/15",
-   "volatility": "3/10",
+   "volatility": "10/10",
    "fundamental": "5/10",
    "costs": "4/10",
    "reward_risk": "0/10",
-   "event_risk": "2/5",
-   "liquidity": "3/5"
+   "event_risk": "0/5",
+   "liquidity": "5/5"
   },
   "risk": null,
   "executable": false,
@@ -527,40 +520,30 @@
   "levels": {
    "prev_day_high": 93.13,
    "prev_day_low": 90.0,
-   "session_high": null,
-   "session_low": null,
+   "session_high": 93.48,
+   "session_low": 91.47,
    "support": [
+    91.765,
     90.361,
-    89.005,
-    87.498
+    89.005
    ],
    "resistance": [
-    91.756,
     92.58,
-    93.77
+    93.77,
+    94.73
    ],
-   "h4_swing_high": 96.55,
+   "h4_swing_high": 91.83,
    "h4_swing_low": 87.38,
    "fvg_h1": [
-    {
-     "dir": "bearish",
-     "top": 95.97,
-     "bottom": 93.55
-    },
-    {
-     "dir": "bearish",
-     "top": 92.62,
-     "bottom": 92.6
-    },
-    {
-     "dir": "bearish",
-     "top": 92.46,
-     "bottom": 92.29
-    },
     {
      "dir": "bullish",
      "top": 91.13,
      "bottom": 88.31
+    },
+    {
+     "dir": "bullish",
+     "top": 91.7,
+     "bottom": 91.61
     }
    ],
    "zones_h1": [
@@ -585,14 +568,14 @@
      "bottom": 87.38
     }
    ],
-   "latest_m15_bar_utc": "2026-12-04T21:45:00+00:00"
+   "latest_m15_bar_utc": "2026-12-07T14:00:00+00:00"
   },
   "indicators": {
    "D1": {
     "close": 91.63,
     "ema20": 95.29,
     "ema50": 98.034,
-    "ema200": 92.589,
+    "ema200": 92.596,
     "rsi14": 39.9,
     "macd_hist": 0.3806,
     "atr14": 4.007,
@@ -601,52 +584,52 @@
     "bias": 0
    },
    "H4": {
-    "close": 91.63,
-    "ema20": 90.805,
-    "ema50": 90.772,
-    "ema200": 95.124,
-    "rsi14": 53.2,
-    "macd_hist": -0.1558,
-    "atr14": 1.607,
-    "bb_upper": 94.971,
-    "bb_lower": 88.154,
+    "close": 91.82,
+    "ema20": 91.289,
+    "ema50": 90.993,
+    "ema200": 95.011,
+    "rsi14": 52.7,
+    "macd_hist": 0.141,
+    "atr14": 1.486,
+    "bb_upper": 94.981,
+    "bb_lower": 88.126,
     "bias": 0
    },
    "H1": {
-    "close": 91.63,
-    "ema20": 90.631,
-    "ema50": 90.857,
-    "ema200": 90.899,
-    "rsi14": 56.9,
-    "macd_hist": 0.2931,
-    "atr14": 0.822,
-    "bb_upper": 92.678,
-    "bb_lower": 87.836,
-    "bias": 0
+    "close": 92.28,
+    "ema20": 92.067,
+    "ema50": 91.605,
+    "ema200": 91.125,
+    "rsi14": 53.7,
+    "macd_hist": -0.1133,
+    "atr14": 0.676,
+    "bb_upper": 93.617,
+    "bb_lower": 90.932,
+    "bias": 1
    },
    "M15": {
-    "close": 91.63,
-    "ema20": 91.233,
-    "ema50": 90.68,
-    "ema200": 90.832,
-    "rsi14": 61.4,
-    "macd_hist": -0.0578,
-    "atr14": 0.301,
-    "bb_upper": 91.851,
-    "bb_lower": 91.166,
+    "close": 92.23,
+    "ema20": 92.256,
+    "ema50": 92.281,
+    "ema200": 91.591,
+    "rsi14": 47.7,
+    "macd_hist": 0.0339,
+    "atr14": 0.288,
+    "bb_upper": 92.753,
+    "bb_lower": 91.645,
     "bias": 0
    },
    "structure": {
     "D1": "bearish",
-    "H4": "bearish",
+    "H4": "bullish",
     "H1": "bullish",
-    "H4_last_event": "CHoCH bearish @ 92.04",
-    "H1_divergence": "bearish",
+    "H4_last_event": "CHoCH bullish @ 91.83",
+    "H1_divergence": null,
     "H1_sweeps": 2,
-    "M15_candle": null,
+    "M15_candle": "bullish_pin",
     "volatility": {
-     "regime": "high",
-     "percentile": 90.8
+     "regime": "normal",
+     "percentile": 68.3
     }
    }
   }
