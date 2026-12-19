@@ -1,1 +1,1 @@
-{"XAUUSD": {"price": 3667.9, "signal": "WAIT", "state": "NO SETUP"}, "XAGUSD": {"price": 42.675, "signal": "WAIT", "state": "NO SETUP"}, "USOIL": {"price": 80.25, "signal": "WAIT", "state": "NO SETUP"}, "UKOIL": {"price": 87.04, "signal": "WAIT", "state": "NO SETUP"}}
+{"XAUUSD": {"price": 3677.9, "signal": "WAIT", "state": "MARKET CLOSED"}, "XAGUSD": {"price": 43.139, "signal": "WAIT", "state": "MARKET CLOSED"}, "USOIL": {"price": 80.69, "signal": "WAIT", "state": "MARKET CLOSED"}, "UKOIL": {"price": 87.8, "signal": "WAIT", "state": "MARKET CLOSED"}}
