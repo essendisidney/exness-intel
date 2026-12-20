@@ -2,7 +2,7 @@
  "XAUUSD": {
   "key": "XAUUSD",
   "broker_symbol": "XAUUSD",
-  "ts": "2026-12-19T19:23:24.401506+00:00",
+  "ts": "2026-12-20T09:46:56.851336+00:00",
   "signal": "WAIT",
   "state": "MARKET CLOSED",
   "direction_text": "bearish",
@@ -20,7 +20,7 @@
   "rr_to_obstacle": 1.09,
   "holding": "intraday to 2 days (H1 setup)",
   "invalidation": "H1 close above 3683.59 or an H4 CHoCH against the trend; expires 12h after issue if not triggered",
-  "expires_utc": "2026-12-20T07:23:24.401506+00:00",
+  "expires_utc": "2026-12-20T21:46:56.851336+00:00",
   "event": "",
   "supporting": [
    "D1 and H4 EMA stacks both bearish",
@@ -34,7 +34,7 @@
    "nearest opposing level only 1.09R away"
   ],
   "reasons_wait": [
-   "data stale (1283 min old)",
+   "data stale (2147 min old)",
    "market closed: weekend close",
    "only 1.09R of room to the nearest support"
   ],
@@ -137,7 +137,7 @@
     "close": 3677.9,
     "ema20": 3741.12,
     "ema50": 3874.45,
-    "ema200": 4147.96,
+    "ema200": 4148.2,
     "rsi14": 43.4,
     "macd_hist": 10.724,
     "atr14": 108.19,
@@ -147,38 +147,38 @@
    },
    "H4": {
     "close": 3677.9,
-    "ema20": 3691.23,
+    "ema20": 3691.24,
     "ema50": 3709.78,
-    "ema200": 3799.91,
+    "ema200": 3799.87,
     "rsi14": 45.5,
-    "macd_hist": -0.714,
+    "macd_hist": -0.718,
     "atr14": 31.15,
-    "bb_upper": 3738.33,
-    "bb_lower": 3641.82,
+    "bb_upper": 3738.35,
+    "bb_lower": 3641.83,
     "bias": -1
    },
    "H1": {
     "close": 3677.9,
-    "ema20": 3676.3,
+    "ema20": 3676.29,
     "ema50": 3686.4,
-    "ema200": 3711.9,
+    "ema200": 3711.89,
     "rsi14": 49.1,
-    "macd_hist": 0.883,
+    "macd_hist": 0.889,
     "atr14": 13.47,
-    "bb_upper": 3702.0,
-    "bb_lower": 3648.47,
+    "bb_upper": 3702.05,
+    "bb_lower": 3648.42,
     "bias": -1
    },
    "M15": {
     "close": 3677.9,
-    "ema20": 3670.66,
-    "ema50": 3672.12,
+    "ema20": 3670.68,
+    "ema50": 3672.13,
     "ema200": 3686.64,
     "rsi14": 59.4,
-    "macd_hist": 0.368,
+    "macd_hist": 0.364,
     "atr14": 5.95,
-    "bb_upper": 3679.26,
-    "bb_lower": 3664.21,
+    "bb_upper": 3679.32,
+    "bb_lower": 3664.2,
     "bias": 0
    },
    "structure": {
@@ -199,7 +199,7 @@
  "XAGUSD": {
   "key": "XAGUSD",
   "broker_symbol": "XAGUSD",
-  "ts": "2026-12-19T19:23:24.401506+00:00",
+  "ts": "2026-12-20T09:46:56.851336+00:00",
   "signal": "WAIT",
   "state": "MARKET CLOSED",
   "direction_text": "bearish",
@@ -217,20 +217,20 @@
   "rr_to_obstacle": 0.88,
   "holding": "intraday to 2 days (H1 setup)",
   "invalidation": "H1 close above 43.352 or an H4 CHoCH against the trend; expires 12h after issue if not triggered",
-  "expires_utc": "2026-12-20T07:23:24.401506+00:00",
+  "expires_utc": "2026-12-20T21:46:56.851336+00:00",
   "event": "",
   "supporting": [
    "D1 and H4 EMA stacks both bearish",
    "H1 pullback to EMA20/50 zone",
    "M15 MACD histogram aligned",
    "H1 liquidity sweep in trade direction",
-   "fundamentals: DXY 20d trend up, US10Y 20d trend up; gold/silver ratio 86.0"
+   "fundamentals: DXY 20d trend up, US10Y 20d trend up; gold/silver ratio 85.3"
   ],
   "contrary": [
    "nearest opposing level only 0.88R away"
   ],
   "reasons_wait": [
-   "data stale (1283 min old)",
+   "data stale (2147 min old)",
    "market closed: weekend close",
    "only 0.88R of room to the nearest support",
    "score 54 below 60"
@@ -272,8 +272,8 @@
    "futures proxy: price differs from Exness CFD by a basis; levels are indicative only"
   ],
   "levels": {
-   "prev_day_high": 42.746,
-   "prev_day_low": 42.11,
+   "prev_day_high": 43.655,
+   "prev_day_low": 42.325,
    "session_high": null,
    "session_low": null,
    "support": [
@@ -297,7 +297,7 @@
     {
      "dir": "bearish",
      "top": 43.68,
-     "bottom": 43.645
+     "bottom": 43.635
     },
     {
      "dir": "bullish",
@@ -310,46 +310,46 @@
   },
   "indicators": {
    "D1": {
-    "close": 42.746,
-    "ema20": 44.231,
-    "ema50": 48.622,
-    "ema200": 58.362,
-    "rsi14": 42.2,
-    "macd_hist": 0.2804,
-    "atr14": 1.729,
-    "bb_upper": 46.425,
-    "bb_lower": 39.981,
+    "close": 43.139,
+    "ema20": 44.269,
+    "ema50": 48.637,
+    "ema200": 58.369,
+    "rsi14": 43.2,
+    "macd_hist": 0.3055,
+    "atr14": 1.737,
+    "bb_upper": 46.438,
+    "bb_lower": 40.008,
     "bias": -1
    },
    "H4": {
     "close": 43.139,
-    "ema20": 43.026,
-    "ema50": 43.432,
-    "ema200": 46.477,
+    "ema20": 43.025,
+    "ema50": 43.431,
+    "ema200": 46.476,
     "rsi14": 50.4,
-    "macd_hist": 0.0519,
+    "macd_hist": 0.0521,
     "atr14": 0.662,
-    "bb_upper": 43.892,
-    "bb_lower": 41.927,
+    "bb_upper": 43.891,
+    "bb_lower": 41.925,
     "bias": -1
    },
    "H1": {
     "close": 43.139,
     "ema20": 42.958,
-    "ema50": 42.99,
+    "ema50": 42.989,
     "ema200": 43.487,
     "rsi14": 54.7,
-    "macd_hist": 0.0415,
+    "macd_hist": 0.0417,
     "atr14": 0.286,
-    "bb_upper": 43.21,
-    "bb_lower": 42.504,
+    "bb_upper": 43.209,
+    "bb_lower": 42.503,
     "bias": 0
    },
    "M15": {
     "close": 43.139,
     "ema20": 42.994,
     "ema50": 42.932,
-    "ema200": 42.988,
+    "ema200": 42.987,
     "rsi14": 60.3,
     "macd_hist": -0.0054,
     "atr14": 0.118,
@@ -375,7 +375,7 @@
  "USOIL": {
   "key": "USOIL",
   "broker_symbol": "USOIL",
-  "ts": "2026-12-19T19:23:24.401506+00:00",
+  "ts": "2026-12-20T09:46:56.851336+00:00",
   "signal": "WAIT",
   "state": "MARKET CLOSED",
   "direction_text": "no D1/H4 agreement",
@@ -398,7 +398,7 @@
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (1283 min old)",
+   "data stale (2147 min old)",
    "market closed: weekend close",
    "D1 bias +0 and H4 bias +0 do not agree"
   ],
@@ -421,8 +421,8 @@
    "futures proxy: price differs from Exness CFD by a basis; levels are indicative only"
   ],
   "levels": {
-   "prev_day_high": 82.15,
-   "prev_day_low": 80.36,
+   "prev_day_high": 81.53,
+   "prev_day_low": 79.85,
    "session_high": null,
    "session_low": null,
    "support": [
@@ -464,50 +464,50 @@
   },
   "indicators": {
    "D1": {
-    "close": 81.25,
-    "ema20": 82.133,
-    "ema50": 86.085,
-    "ema200": 85.181,
-    "rsi14": 45.2,
-    "macd_hist": 0.2311,
-    "atr14": 3.254,
-    "bb_upper": 87.357,
-    "bb_lower": 76.24,
+    "close": 80.69,
+    "ema20": 82.08,
+    "ema50": 86.063,
+    "ema200": 85.172,
+    "rsi14": 44.1,
+    "macd_hist": 0.1954,
+    "atr14": 3.246,
+    "bb_upper": 87.345,
+    "bb_lower": 76.196,
     "bias": 0
    },
    "H4": {
     "close": 80.69,
     "ema20": 79.737,
     "ema50": 79.862,
-    "ema200": 84.161,
+    "ema200": 84.16,
     "rsi14": 60.5,
     "macd_hist": 0.2268,
     "atr14": 0.846,
-    "bb_upper": 82.696,
-    "bb_lower": 75.623,
+    "bb_upper": 82.698,
+    "bb_lower": 75.62,
     "bias": 0
    },
    "H1": {
     "close": 80.69,
-    "ema20": 80.66,
-    "ema50": 80.029,
+    "ema20": 80.659,
+    "ema50": 80.028,
     "ema200": 79.938,
     "rsi14": 52.8,
-    "macd_hist": -0.027,
-    "atr14": 0.45,
-    "bb_upper": 81.306,
-    "bb_lower": 79.985,
+    "macd_hist": -0.0266,
+    "atr14": 0.449,
+    "bb_upper": 81.308,
+    "bb_lower": 79.98,
     "bias": 1
    },
    "M15": {
     "close": 80.69,
-    "ema20": 80.916,
-    "ema50": 80.801,
-    "ema200": 80.033,
+    "ema20": 80.915,
+    "ema50": 80.8,
+    "ema200": 80.032,
     "rsi14": 43.7,
-    "macd_hist": -0.0217,
+    "macd_hist": -0.022,
     "atr14": 0.221,
-    "bb_upper": 81.281,
+    "bb_upper": 81.28,
     "bb_lower": 80.622,
     "bias": 0
    },
@@ -529,7 +529,7 @@
  "UKOIL": {
   "key": "UKOIL",
   "broker_symbol": "UKOIL",
-  "ts": "2026-12-19T19:23:24.401506+00:00",
+  "ts": "2026-12-20T09:46:56.851336+00:00",
   "signal": "WAIT",
   "state": "MARKET CLOSED",
   "direction_text": "no D1/H4 agreement",
@@ -552,7 +552,7 @@
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (1283 min old)",
+   "data stale (2147 min old)",
    "market closed: weekend close",
    "D1 bias +0 and H4 bias +0 do not agree"
   ],
@@ -575,8 +575,8 @@
    "futures proxy: price differs from Exness CFD by a basis; levels are indicative only"
   ],
   "levels": {
-   "prev_day_high": 90.66,
-   "prev_day_low": 88.47,
+   "prev_day_high": 88.57,
+   "prev_day_low": 86.64,
    "session_high": null,
    "session_low": null,
    "support": [
@@ -618,27 +618,27 @@
   },
   "indicators": {
    "D1": {
-    "close": 90.02,
-    "ema20": 90.526,
-    "ema50": 94.67,
-    "ema200": 92.152,
-    "rsi14": 46.1,
-    "macd_hist": 0.2099,
-    "atr14": 3.481,
-    "bb_upper": 97.893,
-    "bb_lower": 83.391,
+    "close": 87.8,
+    "ema20": 90.314,
+    "ema50": 94.583,
+    "ema200": 92.13,
+    "rsi14": 42.2,
+    "macd_hist": 0.0683,
+    "atr14": 3.541,
+    "bb_upper": 97.884,
+    "bb_lower": 83.178,
     "bias": 0
    },
    "H4": {
     "close": 87.8,
     "ema20": 86.41,
-    "ema50": 86.531,
+    "ema50": 86.53,
     "ema200": 91.203,
     "rsi14": 61.8,
-    "macd_hist": 0.3403,
+    "macd_hist": 0.3401,
     "atr14": 0.909,
     "bb_upper": 89.989,
-    "bb_lower": 81.163,
+    "bb_lower": 81.164,
     "bias": 0
    },
    "H1": {
