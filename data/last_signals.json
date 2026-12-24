@@ -2,69 +2,69 @@
  "XAUUSD": {
   "key": "XAUUSD",
   "broker_symbol": "XAUUSD",
-  "ts": "2026-12-23T20:57:27.937423+00:00",
+  "ts": "2026-12-24T10:58:44.726091+00:00",
   "signal": "WAIT",
   "state": "NO SETUP",
   "direction_text": "bearish",
-  "regime": "bearish, breaking previous-day range",
-  "price": 3630.2,
+  "regime": "reversing (H4 CHoCH)",
+  "price": 3657.5,
   "bid": null,
   "ask": null,
   "spread": null,
-  "entry_trigger": "M15 close below 3619.40 with RSI <50 and MACD hist <0",
-  "entry": 3619.4,
-  "stop": 3633.56,
-  "tp1": 3591.08,
-  "tp2": 3589.35,
+  "entry_trigger": "M15 close below 3634.90 with RSI <50 and MACD hist <0",
+  "entry": 3634.9,
+  "stop": 3648.38,
+  "tp1": 3607.93,
+  "tp2": 3586.77,
   "rr": 2.0,
-  "rr_to_obstacle": 0.44,
+  "rr_to_obstacle": 1.62,
   "holding": "intraday to 2 days (H1 setup)",
-  "invalidation": "H1 close above 3633.56 or an H4 CHoCH against the trend; expires 12h after issue if not triggered",
-  "expires_utc": "2026-12-24T08:57:27.937423+00:00",
+  "invalidation": "H1 close above 3648.38 or an H4 CHoCH against the trend; expires 12h after issue if not triggered",
+  "expires_utc": "2026-12-24T22:58:44.726091+00:00",
   "event": "",
   "supporting": [
    "D1 and H4 EMA stacks both bearish",
    "H1 pullback to EMA20/50 zone",
-   "M15 bearish pin",
-   "H4 BOS bearish",
    "H1 liquidity sweep in trade direction",
    "fundamentals: DXY 20d trend up, US10Y 20d trend up"
   ],
   "contrary": [
-   "nearest opposing level only 0.44R away"
+   "nearest opposing level only 1.62R away"
   ],
   "reasons_wait": [
-   "only 0.44R of room to the nearest support"
+   "data stale (359 min old)",
+   "only 1.62R of room to the nearest support",
+   "score 54 below 60"
   ],
-  "score": 69,
+  "score": 54,
   "score_breakdown": {
    "htf_trend": "20/20",
-   "technical": "5/15",
-   "structure": "15/15",
+   "technical": "0/15",
+   "structure": "0/15",
    "volatility": "10/10",
    "fundamental": "10/10",
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "0/5"
+   "liquidity": "5/5"
   },
   "risk": {
    "equity": 28.82,
    "max_loss_allowed": 0.14,
-   "stop_distance": 14.16,
+   "stop_distance": 13.48,
    "tick_size": 0.01,
    "tick_value_per_lot": 1.0,
    "contract_size": 100,
    "min_lot": 0.01,
-   "loss_per_min_lot": 14.61,
+   "loss_per_min_lot": 13.93,
    "allowed_lots": 0.0,
    "planned_lots": 0.0,
-   "max_loss_at_stop": 14.61,
+   "max_loss_at_stop": 13.93,
    "spread_cost": 0.25,
    "slippage_cost": 0.2,
-   "required_margin": 18.1,
+   "required_margin": 18.17,
    "executable": false,
-   "reason": "NOT EXECUTABLE FOR ACCOUNT SIZE: minimum 0.01 lot loses ~$14.61 at this stop vs $0.14 budget",
+   "reason": "NOT EXECUTABLE FOR ACCOUNT SIZE: minimum 0.01 lot loses ~$13.93 at this stop vs $0.14 budget",
    "specs_verified": false
   },
   "executable": false,
@@ -73,22 +73,22 @@
    "futures proxy: price differs from Exness CFD by a basis; levels are indicative only"
   ],
   "levels": {
-   "prev_day_high": 3646.4,
-   "prev_day_low": 3583.9,
-   "session_high": 3636.9,
-   "session_low": 3581.6,
+   "prev_day_high": 3642.2,
+   "prev_day_low": 3581.6,
+   "session_high": 3658.1,
+   "session_low": 3621.4,
    "support": [
+    3635.7,
     3613.1,
-    3589.35,
-    3508.9
+    3586.77
    ],
    "resistance": [
-    3635.7,
     3657.62,
-    3676.5
+    3676.5,
+    3699.45
    ],
    "h4_swing_high": 3628.6,
-   "h4_swing_low": 3583.9,
+   "h4_swing_low": 3581.6,
    "fvg_h1": [
     {
      "dir": "bullish",
@@ -102,68 +102,68 @@
     }
    ],
    "zones_h1": [],
-   "latest_m15_bar_utc": "2026-12-23T20:30:00+00:00"
+   "latest_m15_bar_utc": "2026-12-24T04:45:00+00:00"
   },
   "indicators": {
    "D1": {
-    "close": 3607.3,
-    "ema20": 3719.31,
-    "ema50": 3854.98,
-    "ema200": 4137.66,
-    "rsi14": 39.4,
-    "macd_hist": 1.793,
-    "atr14": 103.01,
-    "bb_upper": 3846.73,
-    "bb_lower": 3539.26,
+    "close": 3618.6,
+    "ema20": 3709.71,
+    "ema50": 3845.71,
+    "ema200": 4132.55,
+    "rsi14": 40.4,
+    "macd_hist": 0.158,
+    "atr14": 99.98,
+    "bb_upper": 3841.67,
+    "bb_lower": 3549.99,
     "bias": -1
    },
    "H4": {
-    "close": 3626.5,
-    "ema20": 3634.5,
-    "ema50": 3668.04,
-    "ema200": 3772.14,
-    "rsi14": 45.5,
-    "macd_hist": 0.656,
-    "atr14": 28.07,
-    "bb_upper": 3692.18,
-    "bb_lower": 3581.64,
+    "close": 3657.5,
+    "ema20": 3637.9,
+    "ema50": 3665.67,
+    "ema200": 3768.48,
+    "rsi14": 53.4,
+    "macd_hist": 6.453,
+    "atr14": 26.44,
+    "bb_upper": 3675.35,
+    "bb_lower": 3588.34,
     "bias": -1
    },
    "H1": {
-    "close": 3626.5,
-    "ema20": 3613.61,
-    "ema50": 3622.67,
-    "ema200": 3670.06,
-    "rsi14": 55.7,
-    "macd_hist": 2.184,
-    "atr14": 14.16,
-    "bb_upper": 3634.54,
-    "bb_lower": 3591.1,
+    "close": 3657.5,
+    "ema20": 3629.88,
+    "ema50": 3627.99,
+    "ema200": 3667.87,
+    "rsi14": 65.2,
+    "macd_hist": 4.366,
+    "atr14": 13.48,
+    "bb_upper": 3660.37,
+    "bb_lower": 3588.11,
     "bias": 0
    },
    "M15": {
-    "close": 3630.2,
-    "ema20": 3619.5,
-    "ema50": 3614.84,
-    "ema200": 3622.84,
-    "rsi14": 65.2,
-    "macd_hist": 1.574,
-    "atr14": 5.99,
-    "bb_upper": 3640.16,
-    "bb_lower": 3593.22,
-    "bias": 0
+    "close": 3657.5,
+    "ema20": 3644.28,
+    "ema50": 3633.77,
+    "ema200": 3627.36,
+    "rsi14": 68.7,
+    "macd_hist": 1.143,
+    "atr14": 6.12,
+    "bb_upper": 3661.33,
+    "bb_lower": 3621.15,
+    "bias": 1
    },
    "structure": {
     "D1": "bearish",
-    "H4": "bearish",
-    "H1": "bearish",
-    "H4_last_event": "BOS bearish @ 3644.2",
-    "H1_divergence": "bearish",
-    "H1_sweeps": 5,
-    "M15_candle": "bearish_pin",
+    "H4": "bullish",
+    "H1": "bullish",
+    "H4_last_event": "CHoCH bullish @ 3628.6",
+    "H1_divergence": null,
+    "H1_sweeps": 1,
+    "M15_candle": "bullish_engulfing",
     "volatility": {
      "regime": "normal",
-     "percentile": 44.2
+     "percentile": 20.8
     }
    }
   }
@@ -171,70 +171,68 @@
  "XAGUSD": {
   "key": "XAGUSD",
   "broker_symbol": "XAGUSD",
-  "ts": "2026-12-23T20:57:27.937423+00:00",
+  "ts": "2026-12-24T10:58:44.726091+00:00",
   "signal": "WAIT",
   "state": "NO SETUP",
   "direction_text": "bearish",
-  "regime": "bearish, breaking previous-day range",
-  "price": 42.035,
+  "regime": "reversing (H4 CHoCH)",
+  "price": 42.47,
   "bid": null,
   "ask": null,
   "spread": null,
-  "entry_trigger": "M15 close below 41.750 with RSI <50 and MACD hist <0",
-  "entry": 41.75,
-  "stop": 42.07,
-  "tp1": 41.109,
-  "tp2": 40.838,
+  "entry_trigger": "M15 close below 42.280 with RSI <50 and MACD hist <0",
+  "entry": 42.28,
+  "stop": 42.596,
+  "tp1": 41.648,
+  "tp2": 41.413,
   "rr": 2.0,
-  "rr_to_obstacle": 1.05,
+  "rr_to_obstacle": 1.12,
   "holding": "intraday to 2 days (H1 setup)",
-  "invalidation": "H1 close above 42.07 or an H4 CHoCH against the trend; expires 12h after issue if not triggered",
-  "expires_utc": "2026-12-24T08:57:27.937423+00:00",
+  "invalidation": "H1 close above 42.596 or an H4 CHoCH against the trend; expires 12h after issue if not triggered",
+  "expires_utc": "2026-12-24T22:58:44.726091+00:00",
   "event": "",
   "supporting": [
    "D1 and H4 EMA stacks both bearish",
    "H1 pullback to EMA20/50 zone",
-   "M15 bearish pin",
-   "H4 BOS bearish",
-   "H1 liquidity sweep in trade direction",
-   "fundamentals: DXY 20d trend up, US10Y 20d trend up; gold/silver ratio 86.3"
+   "fundamentals: DXY 20d trend up, US10Y 20d trend up; gold/silver ratio 85.7"
   ],
   "contrary": [
-   "H1 bullish RSI divergence",
-   "nearest opposing level only 1.05R away"
+   "nearest opposing level only 1.12R away"
   ],
   "reasons_wait": [
-   "only 1.05R of room to the nearest support"
+   "data stale (359 min old)",
+   "only 1.12R of room to the nearest support",
+   "score 54 below 60"
   ],
-  "score": 69,
+  "score": 54,
   "score_breakdown": {
    "htf_trend": "20/20",
-   "technical": "5/15",
-   "structure": "15/15",
+   "technical": "0/15",
+   "structure": "0/15",
    "volatility": "10/10",
    "fundamental": "10/10",
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "0/5"
+   "liquidity": "5/5"
   },
   "risk": {
    "equity": 28.82,
    "max_loss_allowed": 0.14,
-   "stop_distance": 0.32,
+   "stop_distance": 0.316,
    "tick_size": 0.001,
    "tick_value_per_lot": 5.0,
    "contract_size": 5000,
    "min_lot": 0.01,
-   "loss_per_min_lot": 18.5,
+   "loss_per_min_lot": 18.3,
    "allowed_lots": 0.0,
    "planned_lots": 0.0,
-   "max_loss_at_stop": 18.5,
+   "max_loss_at_stop": 18.3,
    "spread_cost": 1.5,
    "slippage_cost": 1.0,
-   "required_margin": 10.44,
+   "required_margin": 10.57,
    "executable": false,
-   "reason": "NOT EXECUTABLE FOR ACCOUNT SIZE: minimum 0.01 lot loses ~$18.50 at this stop vs $0.14 budget",
+   "reason": "NOT EXECUTABLE FOR ACCOUNT SIZE: minimum 0.01 lot loses ~$18.30 at this stop vs $0.14 budget",
    "specs_verified": false
   },
   "executable": false,
@@ -243,33 +241,23 @@
    "futures proxy: price differs from Exness CFD by a basis; levels are indicative only"
   ],
   "levels": {
-   "prev_day_high": 41.09,
-   "prev_day_low": 40.87,
-   "session_high": 42.155,
-   "session_low": 40.84,
+   "prev_day_high": 41.461,
+   "prev_day_low": 40.76,
+   "session_high": 42.66,
+   "session_low": 41.85,
    "support": [
+    42.415,
     41.926,
-    41.413,
-    40.838
+    41.413
    ],
    "resistance": [
-    42.415,
-    43.026,
+    42.865,
+    43.188,
     43.883
    ],
    "h4_swing_high": 41.97,
-   "h4_swing_low": 40.88,
+   "h4_swing_low": 40.84,
    "fvg_h1": [
-    {
-     "dir": "bearish",
-     "top": 42.8,
-     "bottom": 42.725
-    },
-    {
-     "dir": "bearish",
-     "top": 42.57,
-     "bottom": 42.4
-    },
     {
      "dir": "bullish",
      "top": 41.62,
@@ -282,68 +270,68 @@
     }
    ],
    "zones_h1": [],
-   "latest_m15_bar_utc": "2026-12-23T20:30:00+00:00"
+   "latest_m15_bar_utc": "2026-12-24T04:45:00+00:00"
   },
   "indicators": {
    "D1": {
-    "close": 40.977,
-    "ema20": 43.723,
-    "ema50": 48.07,
-    "ema200": 58.032,
-    "rsi14": 37.8,
-    "macd_hist": 0.1524,
-    "atr14": 1.62,
-    "bb_upper": 46.416,
-    "bb_lower": 39.862,
+    "close": 41.461,
+    "ema20": 43.507,
+    "ema50": 47.811,
+    "ema200": 57.868,
+    "rsi14": 39.7,
+    "macd_hist": 0.1405,
+    "atr14": 1.555,
+    "bb_upper": 46.363,
+    "bb_lower": 39.986,
     "bias": -1
    },
    "H4": {
-    "close": 41.91,
-    "ema20": 41.991,
-    "ema50": 42.66,
-    "ema200": 45.741,
-    "rsi14": 47.1,
-    "macd_hist": -0.0138,
-    "atr14": 0.649,
-    "bb_upper": 43.643,
-    "bb_lower": 40.661,
+    "close": 42.47,
+    "ema20": 42.085,
+    "ema50": 42.625,
+    "ema200": 45.642,
+    "rsi14": 53.2,
+    "macd_hist": 0.1239,
+    "atr14": 0.619,
+    "bb_upper": 43.209,
+    "bb_lower": 40.821,
     "bias": -1
    },
    "H1": {
-    "close": 41.91,
-    "ema20": 41.553,
-    "ema50": 41.757,
-    "ema200": 42.712,
-    "rsi14": 57.2,
-    "macd_hist": 0.0835,
-    "atr14": 0.32,
-    "bb_upper": 42.045,
-    "bb_lower": 40.934,
+    "close": 42.47,
+    "ema20": 41.965,
+    "ema50": 41.902,
+    "ema200": 42.678,
+    "rsi14": 63.0,
+    "macd_hist": 0.0904,
+    "atr14": 0.316,
+    "bb_upper": 42.72,
+    "bb_lower": 40.92,
     "bias": 0
    },
    "M15": {
-    "close": 42.035,
-    "ema20": 41.777,
-    "ema50": 41.604,
-    "ema200": 41.757,
-    "rsi14": 68.5,
-    "macd_hist": 0.0188,
-    "atr14": 0.133,
-    "bb_upper": 42.264,
-    "bb_lower": 41.251,
-    "bias": 0
+    "close": 42.47,
+    "ema20": 42.309,
+    "ema50": 42.078,
+    "ema200": 41.886,
+    "rsi14": 61.1,
+    "macd_hist": 0.0018,
+    "atr14": 0.145,
+    "bb_upper": 42.589,
+    "bb_lower": 41.971,
+    "bias": 1
    },
    "structure": {
     "D1": "bearish",
-    "H4": "bearish",
+    "H4": "bullish",
     "H1": "bullish",
-    "H4_last_event": "BOS bearish @ 42.1",
-    "H1_divergence": "bullish",
-    "H1_sweeps": 4,
-    "M15_candle": "bearish_pin",
+    "H4_last_event": "CHoCH bullish @ 41.97",
+    "H1_divergence": null,
+    "H1_sweeps": 0,
+    "M15_candle": null,
     "volatility": {
      "regime": "normal",
-     "percentile": 46.7
+     "percentile": 45.0
     }
    }
   }
@@ -351,12 +339,12 @@
  "USOIL": {
   "key": "USOIL",
   "broker_symbol": "USOIL",
-  "ts": "2026-12-23T20:57:27.937423+00:00",
+  "ts": "2026-12-24T10:58:44.726091+00:00",
   "signal": "WAIT",
   "state": "NO SETUP",
   "direction_text": "no D1/H4 agreement",
-  "regime": "highly volatile",
-  "price": 81.42,
+  "regime": "range-bound / mixed",
+  "price": 80.84,
   "bid": null,
   "ask": null,
   "spread": null,
@@ -372,23 +360,22 @@
   "expires_utc": null,
   "event": "",
   "supporting": [],
-  "contrary": [
-   "H1 ATR at 92.5th percentile"
-  ],
+  "contrary": [],
   "reasons_wait": [
+   "data stale (359 min old)",
    "D1 bias +0 and H4 bias +0 do not agree"
   ],
-  "score": 17,
+  "score": 29,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
    "structure": "0/15",
-   "volatility": "3/10",
+   "volatility": "10/10",
    "fundamental": "5/10",
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "0/5"
+   "liquidity": "5/5"
   },
   "risk": null,
   "executable": false,
@@ -397,22 +384,22 @@
    "futures proxy: price differs from Exness CFD by a basis; levels are indicative only"
   ],
   "levels": {
-   "prev_day_high": 85.08,
-   "prev_day_low": 81.18,
-   "session_high": 84.45,
-   "session_low": 80.63,
+   "prev_day_high": 84.49,
+   "prev_day_low": 80.63,
+   "session_high": 81.43,
+   "session_low": 80.64,
    "support": [
-    81.297,
+    80.737,
     80.057,
     79.07
    ],
    "resistance": [
+    81.424,
     82.32,
-    83.187,
-    83.977
+    83.187
    ],
    "h4_swing_high": 85.08,
-   "h4_swing_low": 80.19,
+   "h4_swing_low": 80.63,
    "fvg_h1": [
     {
      "dir": "bearish",
@@ -436,55 +423,55 @@
     }
    ],
    "zones_h1": [],
-   "latest_m15_bar_utc": "2026-12-23T20:30:00+00:00"
+   "latest_m15_bar_utc": "2026-12-24T04:45:00+00:00"
   },
   "indicators": {
    "D1": {
-    "close": 84.34,
-    "ema20": 82.327,
-    "ema50": 85.861,
-    "ema200": 85.136,
-    "rsi14": 52.3,
-    "macd_hist": 0.6828,
-    "atr14": 3.198,
-    "bb_upper": 87.442,
-    "bb_lower": 76.368,
+    "close": 81.29,
+    "ema20": 82.228,
+    "ema50": 85.681,
+    "ema200": 85.104,
+    "rsi14": 45.9,
+    "macd_hist": 0.6439,
+    "atr14": 3.246,
+    "bb_upper": 87.41,
+    "bb_lower": 76.324,
     "bias": 0
    },
    "H4": {
-    "close": 81.28,
-    "ema20": 81.865,
-    "ema50": 81.061,
-    "ema200": 83.824,
-    "rsi14": 48.0,
-    "macd_hist": -0.241,
-    "atr14": 1.013,
-    "bb_upper": 84.486,
-    "bb_lower": 79.436,
+    "close": 80.84,
+    "ema20": 81.634,
+    "ema50": 81.052,
+    "ema200": 83.741,
+    "rsi14": 45.0,
+    "macd_hist": -0.3525,
+    "atr14": 0.897,
+    "bb_upper": 84.477,
+    "bb_lower": 79.483,
     "bias": 0
    },
    "H1": {
-    "close": 81.28,
-    "ema20": 82.086,
-    "ema50": 82.239,
-    "ema200": 81.082,
-    "rsi14": 38.4,
-    "macd_hist": -0.1744,
-    "atr14": 0.568,
-    "bb_upper": 84.817,
-    "bb_lower": 80.068,
+    "close": 80.84,
+    "ema20": 81.537,
+    "ema50": 81.93,
+    "ema200": 81.085,
+    "rsi14": 35.3,
+    "macd_hist": -0.0105,
+    "atr14": 0.448,
+    "bb_upper": 82.176,
+    "bb_lower": 80.574,
     "bias": 0
    },
    "M15": {
-    "close": 81.42,
-    "ema20": 81.348,
-    "ema50": 81.746,
-    "ema200": 82.248,
-    "rsi14": 50.1,
-    "macd_hist": 0.0599,
-    "atr14": 0.259,
-    "bb_upper": 81.752,
-    "bb_lower": 80.89,
+    "close": 80.84,
+    "ema20": 81.067,
+    "ema50": 81.313,
+    "ema200": 81.971,
+    "rsi14": 40.5,
+    "macd_hist": -0.0399,
+    "atr14": 0.178,
+    "bb_upper": 81.511,
+    "bb_lower": 80.737,
     "bias": -1
    },
    "structure": {
@@ -492,12 +479,12 @@
     "H4": "bullish",
     "H1": "bearish",
     "H4_last_event": "BOS bullish @ 81.97",
-    "H1_divergence": null,
-    "H1_sweeps": 4,
-    "M15_candle": "bearish_pin",
+    "H1_divergence": "bullish",
+    "H1_sweeps": 1,
+    "M15_candle": null,
     "volatility": {
-     "regime": "high",
-     "percentile": 92.5
+     "regime": "normal",
+     "percentile": 38.3
     }
    }
   }
@@ -505,12 +492,12 @@
  "UKOIL": {
   "key": "UKOIL",
   "broker_symbol": "UKOIL",
-  "ts": "2026-12-23T20:57:27.937423+00:00",
+  "ts": "2026-12-24T10:58:44.726091+00:00",
   "signal": "WAIT",
   "state": "NO SETUP",
   "direction_text": "no D1/H4 agreement",
-  "regime": "highly volatile",
-  "price": 88.55,
+  "regime": "reversing (H4 CHoCH)",
+  "price": 87.79,
   "bid": null,
   "ask": null,
   "spread": null,
@@ -526,23 +513,22 @@
   "expires_utc": null,
   "event": "",
   "supporting": [],
-  "contrary": [
-   "H1 ATR at 91.7th percentile"
-  ],
+  "contrary": [],
   "reasons_wait": [
+   "data stale (359 min old)",
    "D1 bias +0 and H4 bias +0 do not agree"
   ],
-  "score": 17,
+  "score": 29,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
    "structure": "0/15",
-   "volatility": "3/10",
+   "volatility": "10/10",
    "fundamental": "5/10",
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "0/5"
+   "liquidity": "5/5"
   },
   "risk": null,
   "executable": false,
@@ -551,28 +537,23 @@
    "futures proxy: price differs from Exness CFD by a basis; levels are indicative only"
   ],
   "levels": {
-   "prev_day_high": 94.2,
-   "prev_day_low": 90.13,
-   "session_high": 91.44,
-   "session_low": 87.91,
+   "prev_day_high": 93.87,
+   "prev_day_low": 90.18,
+   "session_high": 88.51,
+   "session_low": 87.6,
    "support": [
-    87.737,
+    87.772,
     87.04,
     86.13
    ],
    "resistance": [
-    88.784,
-    90.317,
-    91.043
+    88.69,
+    89.16,
+    90.24
    ],
    "h4_swing_high": 92.02,
-   "h4_swing_low": 87.22,
+   "h4_swing_low": 87.91,
    "fvg_h1": [
-    {
-     "dir": "bearish",
-     "top": 90.62,
-     "bottom": 90.58
-    },
     {
      "dir": "bearish",
      "top": 90.49,
@@ -587,71 +568,76 @@
      "dir": "bearish",
      "top": 89.45,
      "bottom": 89.11
+    },
+    {
+     "dir": "bearish",
+     "top": 88.04,
+     "bottom": 88.0
     }
    ],
    "zones_h1": [],
-   "latest_m15_bar_utc": "2026-12-23T20:30:00+00:00"
+   "latest_m15_bar_utc": "2026-12-24T04:45:00+00:00"
   },
   "indicators": {
    "D1": {
-    "close": 93.9,
-    "ema20": 90.854,
-    "ema50": 94.486,
-    "ema200": 92.152,
-    "rsi14": 54.0,
-    "macd_hist": 0.8028,
-    "atr14": 3.399,
-    "bb_upper": 98.09,
-    "bb_lower": 83.451,
+    "close": 90.65,
+    "ema20": 90.835,
+    "ema50": 94.336,
+    "ema200": 92.144,
+    "rsi14": 47.6,
+    "macd_hist": 0.8033,
+    "atr14": 3.422,
+    "bb_upper": 98.047,
+    "bb_lower": 83.419,
     "bias": 0
    },
    "H4": {
-    "close": 88.4,
-    "ema20": 88.772,
-    "ema50": 87.876,
-    "ema200": 90.853,
-    "rsi14": 49.8,
-    "macd_hist": -0.2423,
-    "atr14": 0.99,
-    "bb_upper": 91.333,
-    "bb_lower": 86.541,
+    "close": 87.79,
+    "ema20": 88.576,
+    "ema50": 87.893,
+    "ema200": 90.77,
+    "rsi14": 45.5,
+    "macd_hist": -0.3557,
+    "atr14": 0.884,
+    "bb_upper": 91.334,
+    "bb_lower": 86.546,
     "bias": 0
    },
    "H1": {
-    "close": 88.4,
-    "ema20": 89.105,
-    "ema50": 89.186,
-    "ema200": 87.905,
-    "rsi14": 38.7,
-    "macd_hist": -0.1301,
-    "atr14": 0.511,
-    "bb_upper": 91.528,
-    "bb_lower": 87.243,
+    "close": 87.79,
+    "ema20": 88.586,
+    "ema50": 88.914,
+    "ema200": 87.929,
+    "rsi14": 33.3,
+    "macd_hist": -0.0321,
+    "atr14": 0.414,
+    "bb_upper": 89.083,
+    "bb_lower": 87.78,
     "bias": 0
    },
    "M15": {
-    "close": 88.55,
-    "ema20": 88.512,
-    "ema50": 88.813,
-    "ema200": 89.183,
-    "rsi14": 49.7,
-    "macd_hist": 0.0296,
-    "atr14": 0.215,
-    "bb_upper": 88.866,
-    "bb_lower": 88.175,
+    "close": 87.79,
+    "ema20": 88.105,
+    "ema50": 88.381,
+    "ema200": 88.947,
+    "rsi14": 36.3,
+    "macd_hist": -0.052,
+    "atr14": 0.177,
+    "bb_upper": 88.672,
+    "bb_lower": 87.687,
     "bias": -1
    },
    "structure": {
     "D1": "bearish",
-    "H4": "bullish",
+    "H4": "bearish",
     "H1": "bearish",
-    "H4_last_event": "BOS bullish @ 88.85",
+    "H4_last_event": "CHoCH bearish @ 87.91",
     "H1_divergence": null,
-    "H1_sweeps": 5,
+    "H1_sweeps": 2,
     "M15_candle": null,
     "volatility": {
-     "regime": "high",
-     "percentile": 91.7
+     "regime": "normal",
+     "percentile": 29.2
     }
    }
   }
