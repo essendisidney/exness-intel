@@ -2,7 +2,7 @@
  "XAUUSD": {
   "key": "XAUUSD",
   "broker_symbol": "XAUUSD",
-  "ts": "2026-12-25T11:10:09.508026+00:00",
+  "ts": "2026-12-25T20:57:45.918653+00:00",
   "signal": "WAIT",
   "state": "NO SETUP",
   "direction_text": "bearish",
@@ -20,7 +20,7 @@
   "rr_to_obstacle": 0.43,
   "holding": "intraday to 2 days (H1 setup)",
   "invalidation": "H1 close above 3666.04 or an H4 CHoCH against the trend; expires 12h after issue if not triggered",
-  "expires_utc": "2026-12-25T23:10:09.508026+00:00",
+  "expires_utc": "2026-12-26T08:57:45.918653+00:00",
   "event": "",
   "supporting": [
    "D1 and H4 EMA stacks both bearish",
@@ -34,10 +34,11 @@
    "nearest opposing level only 0.43R away"
   ],
   "reasons_wait": [
-   "data stale (1030 min old)",
-   "only 0.43R of room to the nearest support"
+   "data stale (1618 min old)",
+   "only 0.43R of room to the nearest support",
+   "score 59 below 60"
   ],
-  "score": 64,
+  "score": 59,
   "score_breakdown": {
    "htf_trend": "20/20",
    "technical": "15/15",
@@ -47,7 +48,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "5/5"
+   "liquidity": "0/5"
   },
   "risk": {
    "equity": 28.82,
@@ -172,7 +173,7 @@
  "XAGUSD": {
   "key": "XAGUSD",
   "broker_symbol": "XAGUSD",
-  "ts": "2026-12-25T11:10:09.508026+00:00",
+  "ts": "2026-12-25T20:57:45.918653+00:00",
   "signal": "WAIT",
   "state": "NO SETUP",
   "direction_text": "no D1/H4 agreement",
@@ -195,10 +196,10 @@
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (1030 min old)",
+   "data stale (1618 min old)",
    "D1 bias -1 and H4 bias +0 do not agree"
   ],
-  "score": 24,
+  "score": 19,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
@@ -208,7 +209,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "5/5"
+   "liquidity": "0/5"
   },
   "risk": null,
   "executable": false,
@@ -320,7 +321,7 @@
  "USOIL": {
   "key": "USOIL",
   "broker_symbol": "USOIL",
-  "ts": "2026-12-25T11:10:09.508026+00:00",
+  "ts": "2026-12-25T20:57:45.918653+00:00",
   "signal": "WAIT",
   "state": "NO SETUP",
   "direction_text": "no D1/H4 agreement",
@@ -343,10 +344,10 @@
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (1030 min old)",
+   "data stale (1618 min old)",
    "D1 bias +0 and H4 bias +0 do not agree"
   ],
-  "score": 29,
+  "score": 24,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
@@ -356,7 +357,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "5/5"
+   "liquidity": "0/5"
   },
   "risk": null,
   "executable": false,
@@ -473,7 +474,7 @@
  "UKOIL": {
   "key": "UKOIL",
   "broker_symbol": "UKOIL",
-  "ts": "2026-12-25T11:10:09.508026+00:00",
+  "ts": "2026-12-25T20:57:45.918653+00:00",
   "signal": "WAIT",
   "state": "NO SETUP",
   "direction_text": "no D1/H4 agreement",
@@ -496,10 +497,10 @@
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (1030 min old)",
+   "data stale (1618 min old)",
    "D1 bias +0 and H4 bias +0 do not agree"
   ],
-  "score": 29,
+  "score": 24,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
@@ -509,7 +510,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "5/5"
+   "liquidity": "0/5"
   },
   "risk": null,
   "executable": false,
