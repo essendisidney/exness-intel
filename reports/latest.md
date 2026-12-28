@@ -1,32 +1,35 @@
 # EXNESS AI — EVENING MARKET INTELLIGENCE
 
-**Sunday 27 December 2026, 23:14 EAT**
+**Monday 28 December 2026, 15:33 EAT**
 
 > Research output, not financial advice. No trades are placed by this system. Stops are not guaranteed; gaps and slippage can exceed planned losses.
 
 ## A. What changed today
-- XAUUSD: 3,644.8 → 3,644.8 (+0.000); signal WAIT/MARKET CLOSED → WAIT/MARKET CLOSED
-- XAGUSD: 42.645 → 42.645 (+0.000); signal WAIT/MARKET CLOSED → WAIT/MARKET CLOSED
-- USOIL: 80.53 → 80.53 (+0.000); signal WAIT/MARKET CLOSED → WAIT/MARKET CLOSED
-- UKOIL: 87.73 → 87.73 (+0.000); signal WAIT/MARKET CLOSED → WAIT/MARKET CLOSED
+- XAUUSD: 3,644.8 → 3,609.4 (-35.400); signal WAIT/MARKET CLOSED → WAIT/NO SETUP
+- XAGUSD: 42.645 → 41.93 (-0.715); signal WAIT/MARKET CLOSED → WAIT/NO SETUP
+- USOIL: 80.53 → 81.07 (+0.540); signal WAIT/MARKET CLOSED → WAIT/NO SETUP
+- UKOIL: 87.73 → 88.45 (+0.720); signal WAIT/MARKET CLOSED → WAIT/NO SETUP
 
-Cross-asset: DXY 106.06 (-0.31, 20d trend up, close of 2026-12-24); US10Y 5.028 (+0.0, 20d trend up, close of 2026-12-24); gold/silver ratio 85.5.
+Cross-asset: DXY 106.406 (+0.346, 20d trend up, close of 2026-12-28); US10Y 5.028 (+0.0, 20d trend up, close of 2026-12-24); gold/silver ratio 86.1.
 
 Recent headlines (titles only, unverified beyond the publisher):
-- [Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset](https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html) — OilPrice.com, 27 Dec 03:00 EAT
+- [Trump Attacks Cuba After Nearly a Year of Oil Blockade](https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html) — OilPrice.com, 28 Dec 13:31 EAT
+- [$80 Oil Could Be the New Normal in 2027](https://oilprice.com/Latest-Energy-News/World-News/80-Oil-Could-Be-the-New-Normal-in-2027.html) — OilPrice.com, 28 Dec 13:00 EAT
+- [Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Shifts-the-Risks-of-Hormuz-Oil-Shipments-to-Buyers.html) — OilPrice.com, 28 Dec 11:50 EAT
+- [Oil Prices Hold Steady as US Pushes for Direct Talks With Iran](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html) — OilPrice.com, 28 Dec 08:55 EAT
 
 ## B. Updated signals
 | Instrument | Price | Signal | Entry trigger | Stop | TP1 | TP2 | R:R |
 |---|---|---|---|---|---|---|---|
-| XAUUSD | 3,644.8 | WAIT (MARKET CLOSED) | — | — | — | — | — |
-| XAGUSD | 42.645 | WAIT (MARKET CLOSED) | — | — | — | — | — |
-| USOIL | 80.53 | WAIT (MARKET CLOSED) | — | — | — | — | — |
-| UKOIL | 87.73 | WAIT (MARKET CLOSED) | — | — | — | — | — |
+| XAUUSD | 3,609.4 | WAIT (NO SETUP) | — | — | — | — | — |
+| XAGUSD | 41.93 | WAIT (NO SETUP) | — | — | — | — | — |
+| USOIL | 81.07 | WAIT (NO SETUP) | — | — | — | — | — |
+| UKOIL | 88.45 | WAIT (NO SETUP) | — | — | — | — | — |
 
-- XAUUSD: WAIT — data stale (4455 min old); market closed: weekend close; only 0.43R of room to the nearest support; score 59 below 60
-- XAGUSD: WAIT — data stale (4455 min old); market closed: weekend close; D1 bias -1 and H4 bias +0 do not agree
-- USOIL: WAIT — data stale (4455 min old); market closed: weekend close; D1 bias +0 and H4 bias +0 do not agree
-- UKOIL: WAIT — data stale (4455 min old); market closed: weekend close; D1 bias +0 and H4 bias +0 do not agree
+- XAUUSD: WAIT — only 0.91R of room to the nearest support
+- XAGUSD: WAIT — only 0.68R of room to the nearest support; score 59 below 60
+- USOIL: WAIT — D1 bias +0 and H4 bias +0 do not agree
+- UKOIL: WAIT — D1 bias +0 and H4 bias +0 do not agree
 
 ## C. Morning signal review
 No BUY/SELL setups were issued this morning.
@@ -40,20 +43,22 @@ Screenshot position (historical, unverified): USOIL BUY 0.02 @ 100.685. **If sti
 No US releases with published actuals in the window.
 
 **Levels and readings**
-- **XAUUSD** 3,644.8 · D1 -1 / H4 -1 (structure D1 bearish, H4 bullish) · H4 RSI 49.9 · H1 ATR 13.2 · vol low
-  PDH 3,677.6 / PDL 3,621.4 · session —/— · support [3635.7, 3613.1, 3586.77] · resistance [3657.62, 3676.5, 3699.45] · H4 last event: CHoCH bullish @ 3628.6
-- **XAGUSD** 42.645 · D1 -1 / H4 +0 (structure D1 bearish, H4 bullish) · H4 RSI 54.8 · H1 ATR 0.312 · vol normal
-  PDH 43.065 / PDL 41.85 · session —/— · support [42.415, 41.926, 41.413] · resistance [42.865, 43.188, 43.883] · H4 last event: CHoCH bullish @ 41.97
-- **USOIL** 80.53 · D1 +0 / H4 +0 (structure D1 bearish, H4 bearish) · H4 RSI 42.6 · H1 ATR 0.469 · vol normal
-  PDH 81.43 / PDL 80.24 · session —/— · support [80.057, 79.07, 78.26] · resistance [80.737, 81.424, 82.127] · H4 last event: CHoCH bearish @ 80.63
-- **UKOIL** 87.73 · D1 +0 / H4 +0 (structure D1 bearish, H4 bearish) · H4 RSI 45.3 · H1 ATR 0.423 · vol normal
-  PDH 88.51 / PDL 87.41 · session —/— · support [87.04, 86.13, 85.65] · resistance [87.772, 88.69, 89.16] · H4 last event: CHoCH bearish @ 87.91
+- **XAUUSD** 3,609.4 · D1 -1 / H4 -1 (structure D1 bearish, H4 bullish) · H4 RSI 42 · H1 ATR 14.97 · vol normal
+  PDH 3,677.6 / PDL 3,621.4 · session 3,657.2/3,597.5 · support [3586.77, 3508.9, 3453.8] · resistance [3613.1, 3635.7, 3658.78] · H4 last event: CHoCH bullish @ 3628.6
+- **XAGUSD** 41.93 · D1 -1 / H4 -1 (structure D1 bearish, H4 bullish) · H4 RSI 46.7 · H1 ATR 0.336 · vol normal
+  PDH 42.435 / PDL 42.285 · session 43.13/41.67 · support [41.926, 41.413, 40.839] · resistance [42.415, 43.069, 43.883] · H4 last event: CHoCH bullish @ 41.97
+- **USOIL** 81.07 · D1 +0 / H4 +0 (structure D1 bearish, H4 bearish) · H4 RSI 49.3 · H1 ATR 0.541 · vol normal
+  PDH 81.43 / PDL 80.24 · session 82.18/79.89 · support [80.737, 80.015, 79.07] · resistance [81.424, 82.32, 83.187] · H4 last event: CHoCH bearish @ 80.63
+- **UKOIL** 88.45 · D1 +0 / H4 +0 (structure D1 bearish, H4 bearish) · H4 RSI 53.1 · H1 ATR 0.526 · vol high
+  PDH 90.92 / PDL 89.48 · session 89.4/87.14 · support [87.772, 87.057, 86.13] · resistance [88.69, 89.16, 90.317] · H4 last event: CHoCH bearish @ 87.91
 
 ## F. Overnight risk
 No high-impact or tracked events in the window.
 
 - Daily CFD break ~00:00–01:05 EAT; spreads widen around it. Friday close ~23:58 EAT; weekend gaps can jump stops.
-- XAUUSD: NOT EXECUTABLE FOR ACCOUNT SIZE: minimum 0.01 lot loses ~$21.69 at this stop vs $0.14 budget
+- XAUUSD: NOT EXECUTABLE FOR ACCOUNT SIZE: minimum 0.01 lot loses ~$25.34 at this stop vs $0.14 budget
+- XAGUSD: NOT EXECUTABLE FOR ACCOUNT SIZE: minimum 0.01 lot loses ~$34.85 at this stop vs $0.14 budget
+- UKOIL: elevated volatility (H1 ATR high percentile)
 - Prices are from delayed public futures data, not your Exness feed; CFD prices differ by a basis/spread. Nothing here is executable until the MT5 bridge is connected.
 
 ## G. Next-session outlook
