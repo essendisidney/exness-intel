@@ -2,9 +2,9 @@
  "XAUUSD": {
   "key": "XAUUSD",
   "broker_symbol": "XAUUSD",
-  "ts": "2027-01-01T11:54:23.880666+00:00",
+  "ts": "2027-01-01T21:51:59.378804+00:00",
   "signal": "WAIT",
-  "state": "NO SETUP",
+  "state": "MARKET CLOSED",
   "direction_text": "bearish",
   "regime": "reversing (H4 CHoCH)",
   "price": 3588.9,
@@ -20,7 +20,7 @@
   "rr_to_obstacle": 0.09,
   "holding": "intraday to 2 days (H1 setup)",
   "invalidation": "H1 close above 3604.15 or an H4 CHoCH against the trend; expires 12h after issue if not triggered",
-  "expires_utc": "2027-01-01T23:54:23.880666+00:00",
+  "expires_utc": "2027-01-02T09:51:59.378804+00:00",
   "event": "",
   "supporting": [
    "D1 and H4 EMA stacks both bearish",
@@ -34,10 +34,12 @@
    "nearest opposing level only 0.09R away"
   ],
   "reasons_wait": [
-   "data stale (834 min old)",
-   "only 0.09R of room to the nearest support"
+   "data stale (1432 min old)",
+   "market closed: weekend close",
+   "only 0.09R of room to the nearest support",
+   "score 59 below 60"
   ],
-  "score": 64,
+  "score": 59,
   "score_breakdown": {
    "htf_trend": "20/20",
    "technical": "10/15",
@@ -47,7 +49,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "5/5"
+   "liquidity": "0/5"
   },
   "risk": {
    "equity": 28.82,
@@ -130,26 +132,26 @@
    },
    "H4": {
     "close": 3588.9,
-    "ema20": 3580.46,
-    "ema50": 3610.48,
-    "ema200": 3725.46,
+    "ema20": 3580.47,
+    "ema50": 3610.49,
+    "ema200": 3725.43,
     "rsi14": 50.5,
-    "macd_hist": 5.843,
-    "atr14": 28.1,
-    "bb_upper": 3631.51,
-    "bb_lower": 3521.56,
+    "macd_hist": 5.839,
+    "atr14": 28.12,
+    "bb_upper": 3631.48,
+    "bb_lower": 3521.61,
     "bias": -1
    },
    "H1": {
     "close": 3588.9,
-    "ema20": 3577.79,
+    "ema20": 3577.8,
     "ema50": 3574.89,
     "ema200": 3614.81,
     "rsi14": 57.6,
-    "macd_hist": 1.024,
+    "macd_hist": 1.034,
     "atr14": 14.76,
-    "bb_upper": 3598.02,
-    "bb_lower": 3563.18,
+    "bb_upper": 3598.08,
+    "bb_lower": 3563.09,
     "bias": 0
    },
    "M15": {
@@ -158,10 +160,10 @@
     "ema50": 3582.93,
     "ema200": 3574.79,
     "rsi14": 52.9,
-    "macd_hist": -0.585,
-    "atr14": 5.92,
-    "bb_upper": 3594.75,
-    "bb_lower": 3583.63,
+    "macd_hist": -0.584,
+    "atr14": 5.91,
+    "bb_upper": 3594.72,
+    "bb_lower": 3583.66,
     "bias": 1
    },
    "structure": {
@@ -182,9 +184,9 @@
  "XAGUSD": {
   "key": "XAGUSD",
   "broker_symbol": "XAGUSD",
-  "ts": "2027-01-01T11:54:23.880666+00:00",
+  "ts": "2027-01-01T21:51:59.378804+00:00",
   "signal": "WAIT",
-  "state": "NO SETUP",
+  "state": "MARKET CLOSED",
   "direction_text": "no D1/H4 agreement",
   "regime": "reversing (H4 CHoCH)",
   "price": 42.54,
@@ -205,10 +207,11 @@
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (834 min old)",
+   "data stale (1432 min old)",
+   "market closed: weekend close",
    "D1 bias -1 and H4 bias +0 do not agree"
   ],
-  "score": 24,
+  "score": 19,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
@@ -218,7 +221,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "5/5"
+   "liquidity": "0/5"
   },
   "risk": null,
   "executable": false,
@@ -281,24 +284,24 @@
     "close": 42.54,
     "ema20": 41.973,
     "ema50": 42.17,
-    "ema200": 44.769,
+    "ema200": 44.768,
     "rsi14": 57.0,
     "macd_hist": 0.1735,
-    "atr14": 0.687,
+    "atr14": 0.688,
     "bb_upper": 43.301,
     "bb_lower": 40.422,
     "bias": 0
    },
    "H1": {
     "close": 42.54,
-    "ema20": 42.32,
+    "ema20": 42.321,
     "ema50": 41.991,
     "ema200": 42.213,
     "rsi14": 57.3,
     "macd_hist": -0.0232,
     "atr14": 0.381,
     "bb_upper": 42.973,
-    "bb_lower": 41.961,
+    "bb_lower": 41.962,
     "bias": 0
    },
    "M15": {
@@ -309,8 +312,8 @@
     "rsi14": 46.6,
     "macd_hist": -0.0193,
     "atr14": 0.144,
-    "bb_upper": 42.765,
-    "bb_lower": 42.475,
+    "bb_upper": 42.764,
+    "bb_lower": 42.476,
     "bias": 1
    },
    "structure": {
@@ -331,9 +334,9 @@
  "USOIL": {
   "key": "USOIL",
   "broker_symbol": "USOIL",
-  "ts": "2027-01-01T11:54:23.880666+00:00",
+  "ts": "2027-01-01T21:51:59.378804+00:00",
   "signal": "WAIT",
-  "state": "NO SETUP",
+  "state": "MARKET CLOSED",
   "direction_text": "no D1/H4 agreement",
   "regime": "reversing (H4 CHoCH)",
   "price": 80.64,
@@ -354,10 +357,11 @@
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (834 min old)",
+   "data stale (1432 min old)",
+   "market closed: weekend close",
    "D1 bias -1 and H4 bias +0 do not agree"
   ],
-  "score": 29,
+  "score": 24,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
@@ -367,7 +371,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "5/5"
+   "liquidity": "0/5"
   },
   "risk": null,
   "executable": false,
@@ -444,8 +448,8 @@
    "H4": {
     "close": 80.64,
     "ema20": 79.626,
-    "ema50": 80.025,
-    "ema200": 82.755,
+    "ema50": 80.024,
+    "ema200": 82.754,
     "rsi14": 56.0,
     "macd_hist": 0.4008,
     "atr14": 1.026,
@@ -455,14 +459,14 @@
    },
    "H1": {
     "close": 80.64,
-    "ema20": 80.142,
-    "ema50": 79.546,
-    "ema200": 80.089,
-    "rsi14": 61.1,
-    "macd_hist": -0.0474,
+    "ema20": 80.141,
+    "ema50": 79.545,
+    "ema200": 80.088,
+    "rsi14": 61.2,
+    "macd_hist": -0.0475,
     "atr14": 0.553,
-    "bb_upper": 81.63,
-    "bb_lower": 79.014,
+    "bb_upper": 81.628,
+    "bb_lower": 79.015,
     "bias": 0
    },
    "M15": {
@@ -495,9 +499,9 @@
  "UKOIL": {
   "key": "UKOIL",
   "broker_symbol": "UKOIL",
-  "ts": "2027-01-01T11:54:23.880666+00:00",
+  "ts": "2027-01-01T21:51:59.378804+00:00",
   "signal": "WAIT",
-  "state": "NO SETUP",
+  "state": "MARKET CLOSED",
   "direction_text": "no D1/H4 agreement",
   "regime": "reversing (H4 CHoCH)",
   "price": 90.26,
@@ -518,10 +522,11 @@
   "supporting": [],
   "contrary": [],
   "reasons_wait": [
-   "data stale (834 min old)",
+   "data stale (1432 min old)",
+   "market closed: weekend close",
    "D1 bias +0 and H4 bias +0 do not agree"
   ],
-  "score": 29,
+  "score": 24,
   "score_breakdown": {
    "htf_trend": "0/20",
    "technical": "0/15",
@@ -531,7 +536,7 @@
    "costs": "4/10",
    "reward_risk": "0/10",
    "event_risk": "5/5",
-   "liquidity": "5/5"
+   "liquidity": "0/5"
   },
   "risk": null,
   "executable": false,
@@ -607,8 +612,8 @@
    },
    "H4": {
     "close": 90.26,
-    "ema20": 87.935,
-    "ema50": 87.76,
+    "ema20": 87.934,
+    "ema50": 87.759,
     "ema200": 90.032,
     "rsi14": 65.1,
     "macd_hist": 0.5159,
@@ -633,12 +638,12 @@
     "close": 90.26,
     "ema20": 90.024,
     "ema50": 89.486,
-    "ema200": 87.933,
+    "ema200": 87.934,
     "rsi14": 60.8,
     "macd_hist": -0.0335,
     "atr14": 0.238,
     "bb_upper": 90.407,
-    "bb_lower": 89.708,
+    "bb_lower": 89.709,
     "bias": 1
    },
    "structure": {
